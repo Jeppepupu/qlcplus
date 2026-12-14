@@ -306,6 +306,12 @@ int main(int argc, char** argv)
     /* Create the Qt core application object */
     QApplication qapp(argc, argv);
 
+#if defined(Q_OS_LINUX)
+    /* Match the installed qlcplus.desktop, so desktops (GNOME, KDE, Wayland)
+       associate the window with its launcher and icon */
+    QGuiApplication::setDesktopFileName("qlcplus");
+#endif
+
     /* At least MIDI plugin requires this so best to declare it here for everyone */
     qRegisterMetaType<QVariant>("QVariant");
 

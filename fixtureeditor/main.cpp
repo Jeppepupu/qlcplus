@@ -157,6 +157,12 @@ int main(int argc, char** argv)
     /* Create the Qt core application object */
     QApplication qapp(argc, argv);
 
+#if defined(Q_OS_LINUX)
+    /* Match the installed qlcplus-fixtureeditor.desktop, so desktops (GNOME, KDE, Wayland)
+       associate the window with its launcher and icon */
+    QGuiApplication::setDesktopFileName("qlcplus-fixtureeditor");
+#endif
+
 #if defined(__APPLE__) || defined(Q_OS_MAC)
     /* Load plugins from within the bundle ONLY */
     QDir dir(QApplication::applicationDirPath());
