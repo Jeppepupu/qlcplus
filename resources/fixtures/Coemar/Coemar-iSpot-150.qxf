@@ -42,7 +42,7 @@
   <Capability Min="128" Max="192" Preset="RotationIndexed">From no gobo to gobo 6, 360° gobo positioning</Capability>
   <Capability Min="193" Max="255" Preset="RotationClockwiseSlowToFast">Gobo wheel rotation from slow to fast</Capability>
  </Channel>
- <Channel Name="Gobo 360° positiong">
+ <Channel Name="Gobo 360° positioning">
   <Group Byte="0">Gobo</Group>
   <Capability Min="0" Max="10" Preset="RotationStop">no effect</Capability>
   <Capability Min="11" Max="255" Preset="RotationIndexed">proportional indexable gobo positioning 360°</Capability>
@@ -92,7 +92,7 @@
   <Channel Number="5">Shutter, Strobe</Channel>
   <Channel Number="6">Focus</Channel>
   <Channel Number="7">Rotating gobos, selection</Channel>
-  <Channel Number="8" ActsOn="7">Gobo 360° positiong</Channel>
+  <Channel Number="8" ActsOn="7">Gobo 360° positioning</Channel>
   <Channel Number="9" ActsOn="7">Gobo rotation</Channel>
   <Channel Number="10">Colours</Channel>
   <Channel Number="11" ActsOn="7">Gobo shake and black-out effect</Channel>

@@ -69,7 +69,7 @@
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="255">From original pattern to max dots with strobe</Capability>
  </Channel>
- <Channel Name="Color Seletion">
+ <Channel Name="Color Selection">
   <Group Byte="0">Colour</Group>
   <Capability Min="0" Max="24">Pattern color</Capability>
   <Capability Min="25" Max="49" Preset="ColorMacro" Res1="#ffffff">White</Capability>
@@ -92,7 +92,7 @@
   <Channel Number="7">Zoom</Channel>
   <Channel Number="8">Pattern Buildup (drawing)</Channel>
   <Channel Number="9">Dot Effect with Strobe</Channel>
-  <Channel Number="10">Color Seletion</Channel>
+  <Channel Number="10">Color Selection</Channel>
  </Mode>
 <Physical>
    <Bulb Type="RGB Laser" Lumens="0" ColourTemperature="0"/>

@@ -24,7 +24,7 @@
   <Capability Min="136" Max="195">Fade Change, slow to fast</Capability>
   <Capability Min="196" Max="255">Sound Active Pulse Mode</Capability>
  </Channel>
- <Channel Name="Sound Active Pulse Mode Speed/Sensitivty">
+ <Channel Name="Sound Active Pulse Mode Speed/Sensitivity">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Sound Active Pulse Mode Speed/Sensitivity</Capability>
  </Channel>
@@ -56,7 +56,7 @@
   <Channel Number="5">Amber Dimmer</Channel>
   <Channel Number="6">UV Dimmer</Channel>
   <Channel Number="7">Change Mode</Channel>
-  <Channel Number="8">Sound Active Pulse Mode Speed/Sensitivty</Channel>
+  <Channel Number="8">Sound Active Pulse Mode Speed/Sensitivity</Channel>
   <Channel Number="9">Flash/Strobe speed</Channel>
  </Mode>
  <Physical>

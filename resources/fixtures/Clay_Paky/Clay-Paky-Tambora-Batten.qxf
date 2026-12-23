@@ -170,9 +170,9 @@
  <Channel Name="Green fine" Preset="IntensityGreenFine"/>
  <Channel Name="Blue fine" Preset="IntensityBlueFine"/>
  <Channel Name="White fine" Preset="IntensityWhiteFine"/>
- <Channel Name="Backgroud Red" Preset="IntensityRed"/>
- <Channel Name="Backgorund Red fine" Preset="IntensityRedFine"/>
- <Channel Name="Backgound Green" Preset="IntensityGreen"/>
+ <Channel Name="Background Red" Preset="IntensityRed"/>
+ <Channel Name="Background Red fine" Preset="IntensityRedFine"/>
+ <Channel Name="Background Green" Preset="IntensityGreen"/>
  <Channel Name="Background Green fine" Preset="IntensityGreenFine"/>
  <Channel Name="Background Blue" Preset="IntensityBlue"/>
  <Channel Name="Background Blue fine" Preset="IntensityBlueFine"/>
@@ -405,8 +405,8 @@
   <Channel Number="17">Shape Strobe</Channel>
   <Channel Number="18">Shape Dimmer</Channel>
   <Channel Number="19">Shape Transition</Channel>
-  <Channel Number="20">Backgroud Red</Channel>
-  <Channel Number="21">Backgound Green</Channel>
+  <Channel Number="20">Background Red</Channel>
+  <Channel Number="21">Background Green</Channel>
   <Channel Number="22">Background Blue</Channel>
   <Channel Number="23">Background White</Channel>
   <Channel Number="24">Background CTO</Channel>
@@ -438,9 +438,9 @@
   <Channel Number="21">Shape Strobe</Channel>
   <Channel Number="22">Shape Dimmer</Channel>
   <Channel Number="23">Shape Transition</Channel>
-  <Channel Number="24">Backgroud Red</Channel>
-  <Channel Number="25">Backgorund Red fine</Channel>
-  <Channel Number="26">Backgound Green</Channel>
+  <Channel Number="24">Background Red</Channel>
+  <Channel Number="25">Background Red fine</Channel>
+  <Channel Number="26">Background Green</Channel>
   <Channel Number="27">Background Green fine</Channel>
   <Channel Number="28">Background Blue</Channel>
   <Channel Number="29">Background Blue fine</Channel>

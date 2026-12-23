@@ -53,7 +53,7 @@
   <Capability Min="145" Max="184">Automatic drawing and reduction slow to fast</Capability>
   <Capability Min="185" Max="255">Automatic two-sided reduction</Capability>
  </Channel>
- <Channel Name="Color Seletion">
+ <Channel Name="Color Selection">
   <Group Byte="0">Colour</Group>
   <Capability Min="0" Max="16" Preset="ColorMacro" Res1="#ffffff">White</Capability>
   <Capability Min="17" Max="33" Preset="ColorMacro" Res1="#ff0000">Red</Capability>
@@ -111,7 +111,7 @@
   <Channel Number="0">Mode</Channel>
   <Channel Number="1">Patterns</Channel>
   <Channel Number="2">Grating</Channel>
-  <Channel Number="3">Color Seletion</Channel>
+  <Channel Number="3">Color Selection</Channel>
   <Channel Number="4">Red fading</Channel>
   <Channel Number="5">Green fading</Channel>
   <Channel Number="6">Blue fading</Channel>

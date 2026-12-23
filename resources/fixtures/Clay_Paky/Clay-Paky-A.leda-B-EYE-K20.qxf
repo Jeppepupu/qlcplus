@@ -141,7 +141,7 @@
   <Capability Min="128" Max="255" Preset="ResetAll">Complete Reset</Capability>
  </Channel>
  <Channel Name="Zoom" Preset="BeamZoomSmallBig"/>
- <Channel Name="Zoom Rotoation">
+ <Channel Name="Zoom Rotation">
   <Group Byte="0">Beam</Group>
   <Capability Min="0" Max="127">Linear Rotation</Capability>
   <Capability Min="128" Max="190">Fast Rotation</Capability>
@@ -454,7 +454,7 @@
   <Channel Number="17">Function</Channel>
   <Channel Number="18">Reset</Channel>
   <Channel Number="19">Zoom</Channel>
-  <Channel Number="20">Zoom Rotoation</Channel>
+  <Channel Number="20">Zoom Rotation</Channel>
   <Channel Number="21">Red LED 1</Channel>
   <Channel Number="22">Green LED 1</Channel>
   <Channel Number="23">Blue LED 1</Channel>
@@ -847,7 +847,7 @@
   <Channel Number="17">Function</Channel>
   <Channel Number="18">Reset</Channel>
   <Channel Number="19">Zoom</Channel>
-  <Channel Number="20">Zoom Rotoation</Channel>
+  <Channel Number="20">Zoom Rotation</Channel>
   <Channel Number="21">Red LED 1</Channel>
   <Channel Number="22">Green LED 1</Channel>
   <Channel Number="23">Blue LED 1</Channel>
@@ -1166,7 +1166,7 @@
   <Channel Number="17">Function</Channel>
   <Channel Number="18">Reset</Channel>
   <Channel Number="19">Zoom</Channel>
-  <Channel Number="20">Zoom Rotoation</Channel>
+  <Channel Number="20">Zoom Rotation</Channel>
   <Channel Number="21">Shape Selection</Channel>
   <Channel Number="22">Shape Speed</Channel>
   <Channel Number="23">Shape Fade</Channel>
@@ -1203,7 +1203,7 @@
   <Channel Number="17">Function</Channel>
   <Channel Number="18">Reset</Channel>
   <Channel Number="19">Zoom</Channel>
-  <Channel Number="20">Zoom Rotoation</Channel>
+  <Channel Number="20">Zoom Rotation</Channel>
  </Mode>
  <Physical>
   <Bulb Type="LED" Lumens="9800" ColourTemperature="0"/>

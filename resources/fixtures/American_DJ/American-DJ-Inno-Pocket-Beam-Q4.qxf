@@ -12,7 +12,7 @@
  <Channel Name="Pan Movement" Preset="PositionPan"/>
  <Channel Name="Pan Fine" Preset="PositionPanFine"/>
  <Channel Name="Tilt Movement" Preset="PositionTilt"/>
- <Channel Name="Tilt Fiine" Preset="PositionTiltFine"/>
+ <Channel Name="Tilt Fine" Preset="PositionTiltFine"/>
  <Channel Name="Red LED" Preset="IntensityRed"/>
  <Channel Name="Green LED" Preset="IntensityGreen"/>
  <Channel Name="Blue LED" Preset="IntensityBlue"/>
@@ -56,7 +56,7 @@
   <Channel Number="0">Pan Movement</Channel>
   <Channel Number="1">Pan Fine</Channel>
   <Channel Number="2">Tilt Movement</Channel>
-  <Channel Number="3">Tilt Fiine</Channel>
+  <Channel Number="3">Tilt Fine</Channel>
   <Channel Number="4">Red LED</Channel>
   <Channel Number="5">Green LED</Channel>
   <Channel Number="6">Blue LED</Channel>

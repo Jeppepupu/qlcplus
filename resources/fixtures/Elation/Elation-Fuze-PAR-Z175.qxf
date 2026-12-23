@@ -81,7 +81,7 @@
   <Capability Min="249" Max="252">Color Preset 63</Capability>
   <Capability Min="253" Max="255">Color Preset 64</Capability>
  </Channel>
- <Channel Name="Shuter/Strobe">
+ <Channel Name="Shutter/Strobe">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="31">LED OFF</Capability>
   <Capability Min="32" Max="63">LED ON</Capability>
@@ -150,7 +150,7 @@
   <Channel Number="2">Blue</Channel>
   <Channel Number="3">White</Channel>
   <Channel Number="4">Color presets</Channel>
-  <Channel Number="5">Shuter/Strobe</Channel>
+  <Channel Number="5">Shutter/Strobe</Channel>
   <Channel Number="6">Dimmer Intensity</Channel>
   <Channel Number="7">Dimmer Intensity Fine</Channel>
   <Channel Number="8">Zoom</Channel>
@@ -161,7 +161,7 @@
   <Channel Number="13">Special Functions</Channel>
  </Mode>
  <Mode Name="13Ch-sRGBWI">
-  <Channel Number="0">Shuter/Strobe</Channel>
+  <Channel Number="0">Shutter/Strobe</Channel>
   <Channel Number="1">Red</Channel>
   <Channel Number="2">Green</Channel>
   <Channel Number="3">Blue</Channel>
@@ -176,7 +176,7 @@
   <Channel Number="12">Special Functions</Channel>
  </Mode>
  <Mode Name="11Ch-HSI">
-  <Channel Number="0">Shuter/Strobe</Channel>
+  <Channel Number="0">Shutter/Strobe</Channel>
   <Channel Number="1">Hue</Channel>
   <Channel Number="2">Saturation</Channel>
   <Channel Number="3">Intensity</Channel>
@@ -206,7 +206,7 @@
   <Channel Number="1">Green</Channel>
   <Channel Number="2">Blue</Channel>
   <Channel Number="3">White</Channel>
-  <Channel Number="4">Shuter/Strobe</Channel>
+  <Channel Number="4">Shutter/Strobe</Channel>
   <Channel Number="5">Dimmer Intensity</Channel>
   <Channel Number="6">Dimmer Intensity Fine</Channel>
   <Channel Number="7">Zoom</Channel>
@@ -218,7 +218,7 @@
   <Channel Number="1">Green</Channel>
   <Channel Number="2">Blue</Channel>
   <Channel Number="3">White</Channel>
-  <Channel Number="4">Shuter/Strobe</Channel>
+  <Channel Number="4">Shutter/Strobe</Channel>
   <Channel Number="5">Dimmer Intensity</Channel>
   <Channel Number="6">Dimmer Intensity Fine</Channel>
   <Channel Number="7">Zoom</Channel>
@@ -235,7 +235,7 @@
   <Channel Number="7">Special Functions</Channel>
  </Mode>
  <Mode Name="8Ch-sRGBWI">
-  <Channel Number="0">Shuter/Strobe</Channel>
+  <Channel Number="0">Shutter/Strobe</Channel>
   <Channel Number="1">Red</Channel>
   <Channel Number="2">Green</Channel>
   <Channel Number="3">Blue</Channel>

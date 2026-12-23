@@ -58,7 +58,7 @@
   <Capability Min="245" Max="251">Program 36</Capability>
   <Capability Min="252" Max="255">Program 37</Capability>
  </Channel>
- <Channel Name="Speed settings for programm channel">
+ <Channel Name="Speed settings for program channel">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Program speed</Capability>
  </Channel>
@@ -68,7 +68,7 @@
   <Channel Number="2">Green</Channel>
   <Channel Number="3">Blue</Channel>
   <Channel Number="4">LED effects</Channel>
-  <Channel Number="5">Speed settings for programm channel</Channel>
+  <Channel Number="5">Speed settings for program channel</Channel>
  </Mode>
  <Physical>
   <Bulb Type="LED" Lumens="0" ColourTemperature="0"/>

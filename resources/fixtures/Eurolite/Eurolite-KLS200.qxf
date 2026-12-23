@@ -9,7 +9,7 @@
  <Manufacturer>Eurolite</Manufacturer>
  <Model>KLS200</Model>
  <Type>Color Changer</Type>
- <Channel Name="Internal Programs, Auto Mode, Sound Countrolled Mode">
+ <Channel Name="Internal Programs, Auto Mode, Sound Controlled Mode">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="9">Off</Capability>
   <Capability Min="10" Max="29">Program 1</Capability>
@@ -45,7 +45,7 @@
  <Channel Name="Spot 4: Green" Preset="IntensityGreen"/>
  <Channel Name="Spot 4: Blue" Preset="IntensityBlue"/>
  <Mode Name="Mode 1">
-  <Channel Number="0">Internal Programs, Auto Mode, Sound Countrolled Mode</Channel>
+  <Channel Number="0">Internal Programs, Auto Mode, Sound Controlled Mode</Channel>
   <Channel Number="1">Master Dimmer</Channel>
   <Channel Number="2">Strobe</Channel>
   <Channel Number="3">Spot 1: Red</Channel>

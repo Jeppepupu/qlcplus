@@ -10,7 +10,7 @@
  <Model>PLProfile1 MkII</Model>
  <Type>Color Changer</Type>
  <Channel Name="Intensity - High Byte" Preset="IntensityDimmer"/>
- <Channel Name="Intenisty - Low Byte" Preset="IntensityDimmerFine"/>
+ <Channel Name="Intensity - Low Byte" Preset="IntensityDimmerFine"/>
  <Channel Name="Red - High Byte" Preset="IntensityRed"/>
  <Channel Name="Red - Low Byte" Preset="IntensityRedFine"/>
  <Channel Name="Green - High Byte" Preset="IntensityGreen"/>
@@ -145,7 +145,7 @@
  </Channel>
  <Mode Name="16-Bit">
   <Channel Number="0">Intensity - High Byte</Channel>
-  <Channel Number="1">Intenisty - Low Byte</Channel>
+  <Channel Number="1">Intensity - Low Byte</Channel>
   <Channel Number="2">Red - High Byte</Channel>
   <Channel Number="3">Red - Low Byte</Channel>
   <Channel Number="4">Green - High Byte</Channel>

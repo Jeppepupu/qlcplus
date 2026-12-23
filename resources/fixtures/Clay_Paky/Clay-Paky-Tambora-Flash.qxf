@@ -16,7 +16,7 @@
  <Channel Name="Layer 1 Blue" Preset="IntensityBlue"/>
  <Channel Name="Layer 1 Blue fine" Preset="IntensityBlueFine"/>
  <Channel Name="Layer 1 White" Preset="IntensityWhite"/>
- <Channel Name="Layere 1 White fine" Preset="IntensityWhiteFine"/>
+ <Channel Name="Layer 1 White fine" Preset="IntensityWhiteFine"/>
  <Channel Name="Layer 1 CTO">
   <Group Byte="0">Colour</Group>
   <Capability Min="0" Max="9">Unused range</Capability>
@@ -250,7 +250,7 @@
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="5" Preset="Alias">No function</Capability>
   <Capability Min="6" Max="130" Preset="Alias">Static
-   <Alias Mode="Advance" Channel="Layer 2 Indexing Speed Nothing" With="Layer 2 Indexing Speed Staic"/>
+   <Alias Mode="Advance" Channel="Layer 2 Indexing Speed Nothing" With="Layer 2 Indexing Speed Static"/>
   </Capability>
   <Capability Min="131" Max="255" Preset="Alias">Dynamic
    <Alias Mode="Advance" Channel="Layer 2 Indexing Speed Nothing" With="Layer 2 Indexing Speed Dynamic"/>
@@ -338,7 +338,7 @@
   <Capability Min="125" Max="130">Stop</Capability>
   <Capability Min="131" Max="255">Speed slow to fast, backward</Capability>
  </Channel>
- <Channel Name="Layer 2 Indexing Speed Staic">
+ <Channel Name="Layer 2 Indexing Speed Static">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Indexing</Capability>
  </Channel>
@@ -384,7 +384,7 @@
   <Channel Number="4">Layer 1 Blue</Channel>
   <Channel Number="5">Layer 1 Blue fine</Channel>
   <Channel Number="6">Layer 1 White</Channel>
-  <Channel Number="7">Layere 1 White fine</Channel>
+  <Channel Number="7">Layer 1 White fine</Channel>
   <Channel Number="8">Layer 1 CTO</Channel>
   <Channel Number="9">Layer 1 Strobe</Channel>
   <Channel Number="10">Layer 1 Dimmer</Channel>
@@ -442,7 +442,7 @@
   <Channel Number="4">Layer 1 Blue</Channel>
   <Channel Number="5">Layer 1 Blue fine</Channel>
   <Channel Number="6">Layer 1 White</Channel>
-  <Channel Number="7">Layere 1 White fine</Channel>
+  <Channel Number="7">Layer 1 White fine</Channel>
   <Channel Number="8">Layer 1 CTO</Channel>
   <Channel Number="9">Layer 1 Strobe</Channel>
   <Channel Number="10">Layer 1 Dimmer</Channel>

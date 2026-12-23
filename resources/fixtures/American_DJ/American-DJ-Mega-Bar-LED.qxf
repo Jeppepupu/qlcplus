@@ -24,7 +24,7 @@
   <Capability Min="0" Max="0" Preset="ShutterOpen">Off</Capability>
   <Capability Min="1" Max="255" Preset="StrobeSlowToFast">Slow -&gt; Fast</Capability>
  </Channel>
- <Channel Name="Macros / Progams">
+ <Channel Name="Macros / Programs">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="14">Off</Capability>
   <Capability Min="15" Max="28">Red</Capability>
@@ -110,14 +110,14 @@
   </Head>
  </Mode>
  <Mode Name="2 Channels">
-  <Channel Number="0">Macros / Progams</Channel>
+  <Channel Number="0">Macros / Programs</Channel>
   <Channel Number="1">Speed/Sound Sensitivity Control</Channel>
  </Mode>
  <Mode Name="6 Channels">
   <Channel Number="0">Red 1</Channel>
   <Channel Number="1">Green 1</Channel>
   <Channel Number="2">Blue 1</Channel>
-  <Channel Number="3">Macros / Progams</Channel>
+  <Channel Number="3">Macros / Programs</Channel>
   <Channel Number="4">Strobe (6Ch)</Channel>
   <Channel Number="5">Dimmer (6Ch)</Channel>
  </Mode>
@@ -125,7 +125,7 @@
   <Channel Number="0">Red 1</Channel>
   <Channel Number="1">Green 1</Channel>
   <Channel Number="2">Blue 1</Channel>
-  <Channel Number="3">Macros / Progams</Channel>
+  <Channel Number="3">Macros / Programs</Channel>
   <Channel Number="4">Speed/Sound Sensitivity Control</Channel>
   <Channel Number="5">Strobe Speed</Channel>
   <Channel Number="6">Dimmer</Channel>

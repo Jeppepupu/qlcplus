@@ -51,18 +51,18 @@
   <Capability Min="0" Max="8">No function</Capability>
   <Capability Min="9" Max="255" Preset="StrobeSlowToFast">Strobe effect with increasing speed</Capability>
  </Channel>
- <Channel Name="Red Segement 1 + 2" Preset="IntensityRed"/>
- <Channel Name="Green Segement 1 + 2" Preset="IntensityGreen"/>
- <Channel Name="Blue Segement 1 + 2" Preset="IntensityBlue"/>
- <Channel Name="Red Segement 3 + 4" Preset="IntensityRed"/>
- <Channel Name="Green Segement 3 + 4" Preset="IntensityGreen"/>
- <Channel Name="Blue Segement 3 + 4" Preset="IntensityBlue"/>
- <Channel Name="Red Segement 5 + 6" Preset="IntensityRed"/>
- <Channel Name="Green Segement 5 + 6" Preset="IntensityGreen"/>
- <Channel Name="Blue Segement 5 + 6" Preset="IntensityBlue"/>
- <Channel Name="Red Segement 7 + 8" Preset="IntensityRed"/>
- <Channel Name="Green Segement 7 + 8" Preset="IntensityGreen"/>
- <Channel Name="Blue Segement 7 + 8" Preset="IntensityBlue"/>
+ <Channel Name="Red Segment 1 + 2" Preset="IntensityRed"/>
+ <Channel Name="Green Segment 1 + 2" Preset="IntensityGreen"/>
+ <Channel Name="Blue Segment 1 + 2" Preset="IntensityBlue"/>
+ <Channel Name="Red Segment 3 + 4" Preset="IntensityRed"/>
+ <Channel Name="Green Segment 3 + 4" Preset="IntensityGreen"/>
+ <Channel Name="Blue Segment 3 + 4" Preset="IntensityBlue"/>
+ <Channel Name="Red Segment 5 + 6" Preset="IntensityRed"/>
+ <Channel Name="Green Segment 5 + 6" Preset="IntensityGreen"/>
+ <Channel Name="Blue Segment 5 + 6" Preset="IntensityBlue"/>
+ <Channel Name="Red Segment 7 + 8" Preset="IntensityRed"/>
+ <Channel Name="Green Segment 7 + 8" Preset="IntensityGreen"/>
+ <Channel Name="Blue Segment 7 + 8" Preset="IntensityBlue"/>
  <Channel Name="Strobe">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="8">No function</Capability>
@@ -288,24 +288,24 @@
    <Layout Width="4" Height="2"/>
    <Technical PowerConsumption="180" DmxConnector="3-pin"/>
   </Physical>
-  <Channel Number="0">Red Segement 1 + 2</Channel>
-  <Channel Number="1">Green Segement 1 + 2</Channel>
-  <Channel Number="2">Blue Segement 1 + 2</Channel>
+  <Channel Number="0">Red Segment 1 + 2</Channel>
+  <Channel Number="1">Green Segment 1 + 2</Channel>
+  <Channel Number="2">Blue Segment 1 + 2</Channel>
   <Channel Number="3">Warm white Segment 1</Channel>
   <Channel Number="4">Cold white Segment 1</Channel>
-  <Channel Number="5">Red Segement 3 + 4</Channel>
-  <Channel Number="6">Green Segement 3 + 4</Channel>
-  <Channel Number="7">Blue Segement 3 + 4</Channel>
+  <Channel Number="5">Red Segment 3 + 4</Channel>
+  <Channel Number="6">Green Segment 3 + 4</Channel>
+  <Channel Number="7">Blue Segment 3 + 4</Channel>
   <Channel Number="8">Warm white Segment 2</Channel>
   <Channel Number="9">Cold white Segment 2</Channel>
-  <Channel Number="10">Red Segement 5 + 6</Channel>
-  <Channel Number="11">Green Segement 5 + 6</Channel>
-  <Channel Number="12">Blue Segement 5 + 6</Channel>
+  <Channel Number="10">Red Segment 5 + 6</Channel>
+  <Channel Number="11">Green Segment 5 + 6</Channel>
+  <Channel Number="12">Blue Segment 5 + 6</Channel>
   <Channel Number="13">Warm white Segment 3</Channel>
   <Channel Number="14">Cold white Segment 3</Channel>
-  <Channel Number="15">Red Segement 7 + 8</Channel>
-  <Channel Number="16">Green Segement 7 + 8</Channel>
-  <Channel Number="17">Blue Segement 7 + 8</Channel>
+  <Channel Number="15">Red Segment 7 + 8</Channel>
+  <Channel Number="16">Green Segment 7 + 8</Channel>
+  <Channel Number="17">Blue Segment 7 + 8</Channel>
   <Channel Number="18">Warm white Segment 4</Channel>
   <Channel Number="19">Cold white Segment 4</Channel>
   <Channel Number="20">Strobe</Channel>
@@ -359,24 +359,24 @@
    <Layout Width="4" Height="2"/>
    <Technical PowerConsumption="180" DmxConnector="3-pin"/>
   </Physical>
-  <Channel Number="0">Red Segement 1 + 2</Channel>
-  <Channel Number="1">Green Segement 1 + 2</Channel>
-  <Channel Number="2">Blue Segement 1 + 2</Channel>
+  <Channel Number="0">Red Segment 1 + 2</Channel>
+  <Channel Number="1">Green Segment 1 + 2</Channel>
+  <Channel Number="2">Blue Segment 1 + 2</Channel>
   <Channel Number="3">Warm white Segment 1</Channel>
   <Channel Number="4">Cold white Segment 1</Channel>
-  <Channel Number="5">Red Segement 3 + 4</Channel>
-  <Channel Number="6">Green Segement 3 + 4</Channel>
-  <Channel Number="7">Blue Segement 3 + 4</Channel>
+  <Channel Number="5">Red Segment 3 + 4</Channel>
+  <Channel Number="6">Green Segment 3 + 4</Channel>
+  <Channel Number="7">Blue Segment 3 + 4</Channel>
   <Channel Number="8">Warm white Segment 2</Channel>
   <Channel Number="9">Cold white Segment 2</Channel>
-  <Channel Number="10">Red Segement 5 + 6</Channel>
-  <Channel Number="11">Green Segement 5 + 6</Channel>
-  <Channel Number="12">Blue Segement 5 + 6</Channel>
+  <Channel Number="10">Red Segment 5 + 6</Channel>
+  <Channel Number="11">Green Segment 5 + 6</Channel>
+  <Channel Number="12">Blue Segment 5 + 6</Channel>
   <Channel Number="13">Warm white Segment 3</Channel>
   <Channel Number="14">Cold white Segment 3</Channel>
-  <Channel Number="15">Red Segement 7 + 8</Channel>
-  <Channel Number="16">Green Segement 7 + 8</Channel>
-  <Channel Number="17">Blue Segement 7 + 8</Channel>
+  <Channel Number="15">Red Segment 7 + 8</Channel>
+  <Channel Number="16">Green Segment 7 + 8</Channel>
+  <Channel Number="17">Blue Segment 7 + 8</Channel>
   <Channel Number="18">Warm white Segment 4</Channel>
   <Channel Number="19">Cold white Segment 4</Channel>
   <Channel Number="20">Strobe</Channel>

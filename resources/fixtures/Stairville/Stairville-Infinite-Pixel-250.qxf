@@ -137,13 +137,13 @@
   <Capability Min="192" Max="255">Constant anti-clockwise inclination, speed increasing</Capability>
  </Channel>
  <Channel Name="Tilt fine" Preset="PositionTiltFine"/>
- <Channel Name="Continous Pan">
+ <Channel Name="Continuous Pan">
   <Group Byte="0">Pan</Group>
   <Capability Min="0" Max="127" Preset="RotationStop">No movement</Capability>
   <Capability Min="128" Max="191" Preset="RotationClockwiseFastToSlow">Continuous clockwise rotation, speed decreasing</Capability>
   <Capability Min="192" Max="255" Preset="RotationCounterClockwiseSlowToFast">Continuous anti-clockwise rotation, speed increasing</Capability>
  </Channel>
- <Channel Name="Continous Tilt">
+ <Channel Name="Continuous Tilt">
   <Group Byte="0">Tilt</Group>
   <Capability Min="0" Max="127" Preset="RotationStop">No movement</Capability>
   <Capability Min="128" Max="191" Preset="RotationClockwiseFastToSlow">Continuous clockwise rotation, speed decreasing</Capability>
@@ -197,8 +197,8 @@
   <Channel Number="2">Tilt</Channel>
   <Channel Number="3">Tilt fine</Channel>
   <Channel Number="4">Auto-correction of pan and tilt</Channel>
-  <Channel Number="5">Continous Pan</Channel>
-  <Channel Number="6">Continous Tilt</Channel>
+  <Channel Number="5">Continuous Pan</Channel>
+  <Channel Number="6">Continuous Tilt</Channel>
   <Channel Number="7">Master Dimmer</Channel>
   <Channel Number="8">Red 1</Channel>
   <Channel Number="9">Green 1</Channel>
@@ -217,8 +217,8 @@
   <Channel Number="2">Tilt</Channel>
   <Channel Number="3">Tilt fine</Channel>
   <Channel Number="4">Auto-correction of pan and tilt</Channel>
-  <Channel Number="5">Continous Pan</Channel>
-  <Channel Number="6">Continous Tilt</Channel>
+  <Channel Number="5">Continuous Pan</Channel>
+  <Channel Number="6">Continuous Tilt</Channel>
   <Channel Number="7">Reset</Channel>
   <Channel Number="8">Red 1</Channel>
   <Channel Number="9">Green 1</Channel>
@@ -477,8 +477,8 @@
   <Channel Number="2">Tilt</Channel>
   <Channel Number="3">Tilt fine</Channel>
   <Channel Number="4">Auto-correction of pan and tilt</Channel>
-  <Channel Number="5">Continous Pan</Channel>
-  <Channel Number="6">Continous Tilt</Channel>
+  <Channel Number="5">Continuous Pan</Channel>
+  <Channel Number="6">Continuous Tilt</Channel>
   <Channel Number="7">Reset</Channel>
  </Mode>
  <Physical>

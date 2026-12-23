@@ -14,7 +14,7 @@
  <Channel Name="Tilt" Preset="PositionTilt"/>
  <Channel Name="Tilt Fine" Preset="PositionTiltFine"/>
  <Channel Name="Pan-Tilt Speed" Preset="SpeedPanTiltFastSlow"/>
- <Channel Name="Funtions">
+ <Channel Name="Functions">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="29">No function</Capability>
   <Capability Min="30" Max="39">Dimmer Conventional</Capability>
@@ -227,7 +227,7 @@
   <Channel Number="2">Tilt</Channel>
   <Channel Number="3">Tilt Fine</Channel>
   <Channel Number="4">Pan-Tilt Speed</Channel>
-  <Channel Number="5">Funtions</Channel>
+  <Channel Number="5">Functions</Channel>
   <Channel Number="6">Pan - Tilt Macros</Channel>
   <Channel Number="7">Pan - Tilt Macro Speed Fast-Slow</Channel>
   <Channel Number="8">Color</Channel>

@@ -11,7 +11,7 @@
  <Type>Moving Head</Type>
  <Channel Name="Pan Coarse" Preset="PositionPan"/>
  <Channel Name="Pan Fine" Preset="PositionPanFine"/>
- <Channel Name="Tillt Coarse" Preset="PositionTilt"/>
+ <Channel Name="Tilt Coarse" Preset="PositionTilt"/>
  <Channel Name="Tilt Fine" Preset="PositionTiltFine"/>
  <Channel Name="Lamp Function">
   <Group Byte="0">Shutter</Group>
@@ -316,7 +316,7 @@
  <Mode Name="38 Channels">
   <Channel Number="0">Pan Coarse</Channel>
   <Channel Number="1">Pan Fine</Channel>
-  <Channel Number="2">Tillt Coarse</Channel>
+  <Channel Number="2">Tilt Coarse</Channel>
   <Channel Number="3">Tilt Fine</Channel>
   <Channel Number="4">Lamp Function</Channel>
   <Channel Number="5">Shutter Functions</Channel>

@@ -93,7 +93,7 @@
   <Capability Min="224" Max="239">Built-in 14</Capability>
   <Capability Min="240" Max="255">Built-in 15 (built-in 8-14)</Capability>
  </Channel>
- <Channel Name="Buil-in Speed">
+ <Channel Name="Built-in Speed">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Zones and built-in speed (slow to fast)</Capability>
  </Channel>
@@ -197,7 +197,7 @@
   <Channel Number="20">White - Zone 4</Channel>
   <Channel Number="21">Colors</Channel>
   <Channel Number="22">Built-in Control</Channel>
-  <Channel Number="23">Buil-in Speed</Channel>
+  <Channel Number="23">Built-in Speed</Channel>
   <Channel Number="24">Dimmer</Channel>
   <Channel Number="25">Shutter</Channel>
   <Channel Number="26">Zoom</Channel>
@@ -237,7 +237,7 @@
   <Channel Number="5">Blue</Channel>
   <Channel Number="6">White</Channel>
   <Channel Number="7">Built-in Control</Channel>
-  <Channel Number="8">Buil-in Speed</Channel>
+  <Channel Number="8">Built-in Speed</Channel>
   <Channel Number="9">Dimmer</Channel>
   <Channel Number="10">Shutter</Channel>
   <Channel Number="11">Zoom</Channel>

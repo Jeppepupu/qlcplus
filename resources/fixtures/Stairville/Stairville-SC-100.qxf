@@ -11,7 +11,7 @@
  <Type>Scanner</Type>
  <Channel Name="Pan" Preset="PositionPan"/>
  <Channel Name="Tilt" Preset="PositionTilt"/>
- <Channel Name="Patterne/Chase">
+ <Channel Name="Pattern/Chase">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="9">Blackout</Capability>
   <Capability Min="10" Max="159">Pattern</Capability>
@@ -26,7 +26,7 @@
  <Mode Name="Alm">
   <Channel Number="0">Pan</Channel>
   <Channel Number="1">Tilt</Channel>
-  <Channel Number="2">Patterne/Chase</Channel>
+  <Channel Number="2">Pattern/Chase</Channel>
   <Channel Number="3">Strobe</Channel>
  </Mode>
  <Physical>

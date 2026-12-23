@@ -78,7 +78,7 @@
   <Capability Min="239" Max="247">Program 4/Sound 3</Capability>
   <Capability Min="248" Max="255">Program 5/Sound 3</Capability>
  </Channel>
- <Channel Name="Progam Speed / Sound Sensitivity (macro ch. 212-255)">
+ <Channel Name="Program Speed / Sound Sensitivity (macro ch. 212-255)">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="250">Program speed, slow to fast</Capability>
   <Capability Min="251" Max="255">Sound-active program sensitivity</Capability>
@@ -128,7 +128,7 @@
   <Channel Number="14">LED Zone 3 Strobe/Sound</Channel>
   <Channel Number="15">Motor (Zones 1, 2 and 3)</Channel>
   <Channel Number="16">Color Macros and Auto Programs</Channel>
-  <Channel Number="17">Progam Speed / Sound Sensitivity (macro ch. 212-255)</Channel>
+  <Channel Number="17">Program Speed / Sound Sensitivity (macro ch. 212-255)</Channel>
   <Channel Number="18">Motor Control (Color Macros Channel)</Channel>
  </Mode>
  <Mode Name="9 channel">
@@ -139,12 +139,12 @@
   <Channel Number="4">All Strobe/Sound</Channel>
   <Channel Number="5">Motor</Channel>
   <Channel Number="6">Color Macros and Auto Programs</Channel>
-  <Channel Number="7">Progam Speed / Sound Sensitivity (macro ch. 212-255)</Channel>
+  <Channel Number="7">Program Speed / Sound Sensitivity (macro ch. 212-255)</Channel>
   <Channel Number="8">Motor Control (Color Macros Channel)</Channel>
  </Mode>
  <Mode Name="3 channel">
   <Channel Number="0">Color Macros and Auto Programs</Channel>
-  <Channel Number="1">Progam Speed / Sound Sensitivity (macro ch. 212-255)</Channel>
+  <Channel Number="1">Program Speed / Sound Sensitivity (macro ch. 212-255)</Channel>
   <Channel Number="2">Motor</Channel>
  </Mode>
  <Physical>

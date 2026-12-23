@@ -135,7 +135,7 @@
  <Channel Name="Focus 16 bit" Preset="BeamFocusFine"/>
  <Channel Name="Zoom 8 bit" Preset="BeamZoomSmallBig"/>
  <Channel Name="Zoom 16 bit" Preset="BeamZoomFine"/>
- <Channel Name="Effect Weel">
+ <Channel Name="Effect Wheel">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="255">0-100%</Capability>
  </Channel>
@@ -295,7 +295,7 @@
   <Channel Number="20">Focus 16 bit</Channel>
   <Channel Number="21">Zoom 8 bit</Channel>
   <Channel Number="22">Zoom 16 bit</Channel>
-  <Channel Number="23">Effect Weel</Channel>
+  <Channel Number="23">Effect Wheel</Channel>
   <Channel Number="24">Rot Effect</Channel>
   <Channel Number="25">Iris</Channel>
   <Channel Number="26">Framing Shutter 1 Movement</Channel>
@@ -336,7 +336,7 @@
   <Channel Number="21">Focus 16 bit</Channel>
   <Channel Number="22">Zoom 8 bit</Channel>
   <Channel Number="23">Zoom 16 bit</Channel>
-  <Channel Number="24">Effect Weel</Channel>
+  <Channel Number="24">Effect Wheel</Channel>
   <Channel Number="25">Rot Effect</Channel>
   <Channel Number="26">Iris</Channel>
   <Channel Number="27">Framing Shutter 1 Movement</Channel>
@@ -378,7 +378,7 @@
   <Channel Number="22">Focus 16 bit</Channel>
   <Channel Number="23">Zoom 8 bit</Channel>
   <Channel Number="24">Zoom 16 bit</Channel>
-  <Channel Number="25">Effect Weel</Channel>
+  <Channel Number="25">Effect Wheel</Channel>
   <Channel Number="26">Rot Effect</Channel>
   <Channel Number="27">Iris</Channel>
   <Channel Number="28">Framing Shutter 1 Movement</Channel>
@@ -421,7 +421,7 @@
   <Channel Number="23">Focus 16 bit</Channel>
   <Channel Number="24">Zoom 8 bit</Channel>
   <Channel Number="25">Zoom 16 bit</Channel>
-  <Channel Number="26">Effect Weel</Channel>
+  <Channel Number="26">Effect Wheel</Channel>
   <Channel Number="27">Rot Effect</Channel>
   <Channel Number="28">Iris</Channel>
   <Channel Number="29">Framing Shutter 1 Movement</Channel>
@@ -466,7 +466,7 @@
   <Channel Number="25">Focus 16 bit</Channel>
   <Channel Number="26">Zoom 8 bit</Channel>
   <Channel Number="27">Zoom 16 bit</Channel>
-  <Channel Number="28">Effect Weel</Channel>
+  <Channel Number="28">Effect Wheel</Channel>
   <Channel Number="29">Rot Effect</Channel>
   <Channel Number="30">Iris</Channel>
   <Channel Number="31">Framing Shutter 1 Movement</Channel>

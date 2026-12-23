@@ -128,7 +128,7 @@
   <Capability Min="244" Max="249">Random macro selection by audio control</Capability>
   <Capability Min="250" Max="255">Auto random macro selection from fast to slow</Capability>
  </Channel>
- <Channel Name="Efeect Wheel">
+ <Channel Name="Effect Wheel">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="70">Full Beam</Capability>
   <Capability Min="71" Max="179">Beam Shaper</Capability>
@@ -136,7 +136,7 @@
   <Capability Min="200" Max="255">Frost Filter</Capability>
  </Channel>
  <Channel Name="Zoom" Preset="BeamZoomBigSmall"/>
- <Channel Name="Shuttter, strobe">
+ <Channel Name="Shutter, strobe">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="31" Preset="ShutterClose">Shutter Closed</Capability>
   <Capability Min="32" Max="63" Preset="ShutterOpen">Shutter Open</Capability>
@@ -164,9 +164,9 @@
   <Channel Number="10">Yellow</Channel>
   <Channel Number="11">Speed of CMY + dimmer</Channel>
   <Channel Number="12">CMY Color Macros</Channel>
-  <Channel Number="13">Efeect Wheel</Channel>
+  <Channel Number="13">Effect Wheel</Channel>
   <Channel Number="14">Zoom</Channel>
-  <Channel Number="15">Shuttter, strobe</Channel>
+  <Channel Number="15">Shutter, strobe</Channel>
   <Channel Number="16">Dimmer</Channel>
   <Channel Number="17">Dimmer Fine</Channel>
  </Mode>
@@ -183,9 +183,9 @@
   <Channel Number="9">Yellow</Channel>
   <Channel Number="10">Speed of CMY + dimmer</Channel>
   <Channel Number="11">CMY Color Macros</Channel>
-  <Channel Number="12">Efeect Wheel</Channel>
+  <Channel Number="12">Effect Wheel</Channel>
   <Channel Number="13">Zoom</Channel>
-  <Channel Number="14">Shuttter, strobe</Channel>
+  <Channel Number="14">Shutter, strobe</Channel>
   <Channel Number="15">Dimmer</Channel>
  </Mode>
  <Mode Name="Mode 3">
@@ -204,9 +204,9 @@
   <Channel Number="12">Yellow</Channel>
   <Channel Number="13">Speed of CMY + dimmer</Channel>
   <Channel Number="14">CMY Color Macros</Channel>
-  <Channel Number="15">Efeect Wheel</Channel>
+  <Channel Number="15">Effect Wheel</Channel>
   <Channel Number="16">Zoom</Channel>
-  <Channel Number="17">Shuttter, strobe</Channel>
+  <Channel Number="17">Shutter, strobe</Channel>
   <Channel Number="18">Dimmer</Channel>
   <Channel Number="19">Dimmer Fine</Channel>
  </Mode>
@@ -225,9 +225,9 @@
   <Channel Number="11">Yellow</Channel>
   <Channel Number="12">Speed of CMY + dimmer</Channel>
   <Channel Number="13">CMY Color Macros</Channel>
-  <Channel Number="14">Efeect Wheel</Channel>
+  <Channel Number="14">Effect Wheel</Channel>
   <Channel Number="15">Zoom</Channel>
-  <Channel Number="16">Shuttter, strobe</Channel>
+  <Channel Number="16">Shutter, strobe</Channel>
   <Channel Number="17">Dimmer</Channel>
  </Mode>
  <Physical>

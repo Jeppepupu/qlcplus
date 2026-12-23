@@ -115,7 +115,7 @@
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Slow- fast</Capability>
  </Channel>
- <Channel Name="Pan/Tilt Movment Speed">
+ <Channel Name="Pan/Tilt Movement Speed">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="225">Max to min speed</Capability>
   <Capability Min="226" Max="235">blackout by movement</Capability>
@@ -197,7 +197,7 @@
   <Channel Number="54">Dimmer Curves</Channel>
   <Channel Number="55">Auto Programs</Channel>
   <Channel Number="56">Program speed</Channel>
-  <Channel Number="57">Pan/Tilt Movment Speed</Channel>
+  <Channel Number="57">Pan/Tilt Movement Speed</Channel>
   <Channel Number="58">Lamp on/off,reset &amp; programs</Channel>
   <Head>
    <Channel>4</Channel>
@@ -293,7 +293,7 @@
   <Channel Number="9">Dimmer Curves</Channel>
   <Channel Number="10">Auto Programs</Channel>
   <Channel Number="11">Program speed</Channel>
-  <Channel Number="12">Pan/Tilt Movment Speed</Channel>
+  <Channel Number="12">Pan/Tilt Movement Speed</Channel>
   <Channel Number="13">Lamp on/off,reset &amp; programs</Channel>
  </Mode>
  <Mode Name="12 channel">
@@ -307,7 +307,7 @@
   <Channel Number="7">Dimmer Curves</Channel>
   <Channel Number="8">Auto Programs</Channel>
   <Channel Number="9">Program speed</Channel>
-  <Channel Number="10">Pan/Tilt Movment Speed</Channel>
+  <Channel Number="10">Pan/Tilt Movement Speed</Channel>
   <Channel Number="11">Lamp on/off,reset &amp; programs</Channel>
  </Mode>
  <Physical>

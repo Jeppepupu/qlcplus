@@ -276,15 +276,15 @@
    <Alias Mode="Advance" Channel="Strobe indexing Not found" With="Strobe indexing Speed (Static mode)"/>
   </Capability>
   <Capability Min="131" Max="255" Preset="Alias">Dynamic
-   <Alias Mode="Shape RGBW" Channel="Strobe indexing Not found" With="Strobe indexing Speed (Dinamyc mode)"/>
-   <Alias Mode="Shape RGBW16bit" Channel="Strobe indexing Not found" With="Strobe indexing Speed (Dinamyc mode)"/>
-   <Alias Mode="Advance" Channel="Strobe indexing Not found" With="Strobe indexing Speed (Dinamyc mode)"/>
+   <Alias Mode="Shape RGBW" Channel="Strobe indexing Not found" With="Strobe indexing Speed (Dynamic mode)"/>
+   <Alias Mode="Shape RGBW16bit" Channel="Strobe indexing Not found" With="Strobe indexing Speed (Dynamic mode)"/>
+   <Alias Mode="Advance" Channel="Strobe indexing Not found" With="Strobe indexing Speed (Dynamic mode)"/>
   </Capability>
  </Channel>
  <Channel Name="Layer 1 Red" Preset="IntensityRed"/>
  <Channel Name="Layer 1 Green" Preset="IntensityGreen"/>
  <Channel Name="Layer 1 Blue" Preset="IntensityBlue"/>
- <Channel Name="Layer 1 Withe" Preset="IntensityWhite"/>
+ <Channel Name="Layer 1 White" Preset="IntensityWhite"/>
  <Channel Name="Layer 1 CTO">
   <Group Byte="0">Colour</Group>
   <Capability Min="0" Max="9">Off</Capability>
@@ -310,7 +310,7 @@
    <Alias Mode="Advance" Channel="Indexing Layer 2 Not found" With="Indexing Layer 2 (Static mode)"/>
   </Capability>
   <Capability Min="131" Max="255" Preset="Alias">Dynamic
-   <Alias Mode="Advance" Channel="Indexing Layer 2 Not found" With="Indexing Layer 2 (Dinamyc mode)"/>
+   <Alias Mode="Advance" Channel="Indexing Layer 2 Not found" With="Indexing Layer 2 (Dynamic mode)"/>
   </Capability>
  </Channel>
  <Channel Name="Layer 2 Effect">
@@ -389,7 +389,7 @@
  <Channel Name="Layer 2 Red" Preset="IntensityRed"/>
  <Channel Name="Layer 2 Green" Preset="IntensityGreen"/>
  <Channel Name="Layer 2 Blue" Preset="IntensityBlue"/>
- <Channel Name="Layer 2 Withe" Preset="IntensityWhite"/>
+ <Channel Name="Layer 2 White" Preset="IntensityWhite"/>
  <Channel Name="Layer 2 CTO">
   <Group Byte="0">Colour</Group>
   <Capability Min="0" Max="9">Off</Capability>
@@ -612,7 +612,7 @@
   <Channel Number="0">Layer 1 Red</Channel>
   <Channel Number="1">Layer 1 Green</Channel>
   <Channel Number="2">Layer 1 Blue</Channel>
-  <Channel Number="3">Layer 1 Withe</Channel>
+  <Channel Number="3">Layer 1 White</Channel>
   <Channel Number="4">Layer 1 CTO</Channel>
   <Channel Number="5">Layer 1 Strobe</Channel>
   <Channel Number="6">Layer 1 Dimmer</Channel>
@@ -630,7 +630,7 @@
   <Channel Number="18">Layer 2 Red</Channel>
   <Channel Number="19">Layer 2 Green</Channel>
   <Channel Number="20">Layer 2 Blue</Channel>
-  <Channel Number="21">Layer 2 Withe</Channel>
+  <Channel Number="21">Layer 2 White</Channel>
   <Channel Number="22">Layer 2 CTO</Channel>
   <Channel Number="23">Layer 3 Strobe</Channel>
   <Channel Number="24">Layer 3 Dimmer</Channel>

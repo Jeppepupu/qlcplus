@@ -88,7 +88,7 @@
   <Capability Min="191" Max="192">No Rotation</Capability>
   <Capability Min="193" Max="255">Rotation CCW Fast to Slow</Capability>
  </Channel>
- <Channel Name="No Funtion" Preset="NoFunction"/>
+ <Channel Name="No Function" Preset="NoFunction"/>
  <Channel Name="Focus" Preset="BeamFocusFarNear"/>
  <Channel Name="Shutter">
   <Group Byte="0">Shutter</Group>
@@ -115,7 +115,7 @@
   <Channel Number="9">Prism Rotation</Channel>
   <Channel Number="10">Gobos</Channel>
   <Channel Number="11">Gobo Rotation</Channel>
-  <Channel Number="12">No Funtion</Channel>
+  <Channel Number="12">No Function</Channel>
   <Channel Number="13">Focus</Channel>
   <Channel Number="14">Shutter</Channel>
   <Channel Number="15">Dimmer</Channel>
@@ -133,7 +133,7 @@
   <Channel Number="9">Prism Rotation</Channel>
   <Channel Number="10">Gobos</Channel>
   <Channel Number="11">Gobo Rotation</Channel>
-  <Channel Number="12">No Funtion</Channel>
+  <Channel Number="12">No Function</Channel>
   <Channel Number="13">Focus</Channel>
   <Channel Number="14">Shutter</Channel>
   <Channel Number="15">Dimmer</Channel>
@@ -149,7 +149,7 @@
   <Channel Number="7">Prism Rotation</Channel>
   <Channel Number="8">Gobos</Channel>
   <Channel Number="9">Gobo Rotation</Channel>
-  <Channel Number="10">No Funtion</Channel>
+  <Channel Number="10">No Function</Channel>
   <Channel Number="11">Focus</Channel>
   <Channel Number="12">Shutter</Channel>
   <Channel Number="13">Dimmer</Channel>

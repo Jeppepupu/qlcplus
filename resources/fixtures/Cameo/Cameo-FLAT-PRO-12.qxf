@@ -28,7 +28,7 @@
   <Capability Min="221" Max="237" Preset="ColorMacro" Res1="#d4ebff">Cool White</Capability>
   <Capability Min="238" Max="255" Preset="ColorMacro" Res1="#ffff7f">Warm White</Capability>
  </Channel>
- <Channel Name="Stroboscobe" Preset="ShutterStrobeSlowFast"/>
+ <Channel Name="Stroboscope" Preset="ShutterStrobeSlowFast"/>
  <Channel Name="Red" Preset="IntensityRed"/>
  <Channel Name="Green" Preset="IntensityGreen"/>
  <Channel Name="Blue" Preset="IntensityBlue"/>
@@ -62,7 +62,7 @@
  </Mode>
  <Mode Name="3 Channel Macro">
   <Channel Number="0">Master Dimmer</Channel>
-  <Channel Number="1">Stroboscobe</Channel>
+  <Channel Number="1">Stroboscope</Channel>
   <Channel Number="2">Colour Macros</Channel>
  </Mode>
  <Mode Name="3 Channel RGB">
@@ -79,7 +79,7 @@
  </Mode>
  <Mode Name="8 Channel">
   <Channel Number="0">Master Dimmer</Channel>
-  <Channel Number="1">Stroboscobe</Channel>
+  <Channel Number="1">Stroboscope</Channel>
   <Channel Number="2">Red</Channel>
   <Channel Number="3">Green</Channel>
   <Channel Number="4">Blue</Channel>

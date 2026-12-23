@@ -364,7 +364,7 @@
   <Group Byte="1">Colour</Group>
   <Capability Min="0" Max="255">16 bit control</Capability>
  </Channel>
- <Channel Name="Crossfade frrm Layer 1 to Layer 2">
+ <Channel Name="Crossfade from Layer 1 to Layer 2">
   <Group Byte="0">Intensity</Group>
   <Capability Min="0" Max="255">0 - 100%</Capability>
  </Channel>
@@ -572,7 +572,7 @@
   <Channel Number="6">X1 Fine</Channel>
   <Channel Number="7">Y1</Channel>
   <Channel Number="8">Y1 Fine</Channel>
-  <Channel Number="9">Crossfade frrm Layer 1 to Layer 2</Channel>
+  <Channel Number="9">Crossfade from Layer 1 to Layer 2</Channel>
   <Channel Number="10">X2</Channel>
   <Channel Number="11">X2 Fine</Channel>
   <Channel Number="12">Y2</Channel>

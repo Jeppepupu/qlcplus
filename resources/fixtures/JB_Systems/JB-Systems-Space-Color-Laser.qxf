@@ -15,7 +15,7 @@
   <Capability Min="201" Max="254">Stand-Alone</Capability>
   <Capability Min="255" Max="255" Preset="ResetAll">Reset</Capability>
  </Channel>
- <Channel Name="Globo">
+ <Channel Name="Gobo">
   <Group Byte="0">Gobo</Group>
   <Capability Min="0" Max="14">Pattern 1</Capability>
   <Capability Min="15" Max="20">Pattern 2</Capability>
@@ -73,7 +73,7 @@
  </Channel>
  <Mode Name="8 channel">
   <Channel Number="0">Config</Channel>
-  <Channel Number="1">Globo</Channel>
+  <Channel Number="1">Gobo</Channel>
   <Channel Number="2">Rotation</Channel>
   <Channel Number="3">Zoom</Channel>
   <Channel Number="4">Pan</Channel>

@@ -16,7 +16,7 @@
  <Channel Name="Movement Speed (Fast to Slow)" Preset="SpeedPanTiltFastSlow"/>
  <Channel Name="Intensity Red" Preset="IntensityRed"/>
  <Channel Name="Intensity Green" Preset="IntensityGreen"/>
- <Channel Name="Intersity Blue" Preset="IntensityBlue"/>
+ <Channel Name="Intensity Blue" Preset="IntensityBlue"/>
  <Channel Name="Intensity White" Preset="IntensityWhite"/>
  <Channel Name="Light Effects">
   <Group Byte="0">Effect</Group>
@@ -181,7 +181,7 @@
   <Channel Number="2">Movement Speed (Fast to Slow)</Channel>
   <Channel Number="3">Intensity Red</Channel>
   <Channel Number="4">Intensity Green</Channel>
-  <Channel Number="5">Intersity Blue</Channel>
+  <Channel Number="5">Intensity Blue</Channel>
   <Channel Number="6">Intensity White</Channel>
   <Channel Number="7">Light Effects</Channel>
   <Channel Number="8">Effect Speed</Channel>

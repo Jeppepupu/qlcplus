@@ -87,7 +87,7 @@
   <Capability Min="243" Max="251">R(255),G(200),B(150)</Capability>
   <Capability Min="252" Max="255">R(255),G(255),B(255)</Capability>
  </Channel>
- <Channel Name="ID Adress">
+ <Channel Name="ID Address">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="9">ID 1-66</Capability>
   <Capability Min="10" Max="19">ID 1</Capability>
@@ -146,7 +146,7 @@
   <Channel Number="3">Blue</Channel>
   <Channel Number="4">Strobe</Channel>
   <Channel Number="5">Color programs</Channel>
-  <Channel Number="6">ID Adress</Channel>
+  <Channel Number="6">ID Address</Channel>
   <Channel Number="7">Fader response</Channel>
  </Mode>
  <Mode Name="3 Channel">

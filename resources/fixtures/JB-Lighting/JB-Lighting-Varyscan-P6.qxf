@@ -100,7 +100,7 @@
   <Capability Min="192" Max="223">Gobo wheel spin clockwise</Capability>
   <Capability Min="224" Max="255">Gobo wheel spin anticlockwise</Capability>
  </Channel>
- <Channel Name="Gobo Rosition 2">
+ <Channel Name="Gobo Position 2">
   <Group Byte="0">Gobo</Group>
   <Capability Min="0" Max="191">Positioning</Capability>
   <Capability Min="192" Max="222">Rotation clockwise</Capability>
@@ -190,7 +190,7 @@
   <Channel Number="9">Gobo Wheel 1</Channel>
   <Channel Number="10">Not Occupied 3</Channel>
   <Channel Number="11">Gobo Wheel 2</Channel>
-  <Channel Number="12">Gobo Rosition 2</Channel>
+  <Channel Number="12">Gobo Position 2</Channel>
   <Channel Number="13">Colour Wheel</Channel>
   <Channel Number="14">Colour Effect Wheel</Channel>
   <Channel Number="15">Not Occupied 1</Channel>

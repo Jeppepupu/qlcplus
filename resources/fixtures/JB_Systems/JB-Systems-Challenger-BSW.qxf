@@ -43,7 +43,7 @@
   <Capability Min="218" Max="247" Preset="GoboMacro" Res1="">Gobo 8</Capability>
   <Capability Min="248" Max="255">Original gobos</Capability>
  </Channel>
- <Channel Name="Pan/Tilt sound controll">
+ <Channel Name="Pan/Tilt sound control">
   <Group Byte="0">Maintenance</Group>
   <Capability Min="0" Max="7">HOLD (Freeze)</Capability>
   <Capability Min="8" Max="255">Pan/Tilt sound control</Capability>
@@ -208,7 +208,7 @@
   <Channel Number="1">Strobe</Channel>
   <Channel Number="2">Colours</Channel>
   <Channel Number="3">Gobo</Channel>
-  <Channel Number="4">Pan/Tilt sound controll</Channel>
+  <Channel Number="4">Pan/Tilt sound control</Channel>
  </Mode>
  <Mode Name="17 Channel">
   <Channel Number="0">Pan</Channel>
