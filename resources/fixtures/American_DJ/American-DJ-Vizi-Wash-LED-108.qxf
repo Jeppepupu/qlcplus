@@ -24,7 +24,7 @@
   <Capability Min="96" Max="127" Preset="ShutterOpen">LED ON</Capability>
   <Capability Min="128" Max="159">Pulse Effect in Sequence</Capability>
   <Capability Min="160" Max="191" Preset="ShutterOpen">LED ON</Capability>
-  <Capability Min="192" Max="223" Preset="StrobeRandomSlowToFast">RandomeStrobe Slow-Fast</Capability>
+  <Capability Min="192" Max="223" Preset="StrobeRandomSlowToFast">Random Strobe Slow-Fast</Capability>
   <Capability Min="224" Max="255" Preset="ShutterOpen">LED ON</Capability>
  </Channel>
  <Channel Name="Dimmer" Preset="IntensityMasterDimmer"/>

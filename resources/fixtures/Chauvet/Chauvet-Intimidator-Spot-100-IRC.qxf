@@ -31,7 +31,7 @@
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="3" Preset="ShutterClose">Closed</Capability>
   <Capability Min="4" Max="7" Preset="ShutterOpen">Open</Capability>
-  <Capability Min="8" Max="215" Preset="StrobeFreqRange" Res1="0" Res2="20">Stobe effect with increasing speed (0 to 20Hz)</Capability>
+  <Capability Min="8" Max="215" Preset="StrobeFreqRange" Res1="0" Res2="20">Strobe effect with increasing speed (0 to 20Hz)</Capability>
   <Capability Min="216" Max="255" Preset="ShutterOpen">Open</Capability>
  </Channel>
  <Channel Name="Dimmer" Preset="IntensityDimmer"/>

@@ -34,7 +34,7 @@
   <Capability Min="181" Max="217">Sound-Active Program 1</Capability>
   <Capability Min="218" Max="255">Sound-Active Program 2</Capability>
  </Channel>
- <Channel Name="Auto Speed/Sound Sensivitity (Ch 8 Value Dependent)">
+ <Channel Name="Auto Speed/Sound Sensitivity (Ch 8 Value Dependent)">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="255">See User Manual</Capability>
  </Channel>
@@ -55,7 +55,7 @@
   <Channel Number="5">Color Macro</Channel>
   <Channel Number="6">Strobe</Channel>
   <Channel Number="7">Automatic/Sound-Active Programs</Channel>
-  <Channel Number="8">Auto Speed/Sound Sensivitity (Ch 8 Value Dependent)</Channel>
+  <Channel Number="8">Auto Speed/Sound Sensitivity (Ch 8 Value Dependent)</Channel>
   <Channel Number="9">Dimmer Speed Mode</Channel>
  </Mode>
  <Mode Name="5 Channel">

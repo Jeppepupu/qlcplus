@@ -39,13 +39,13 @@
   <Capability Min="0" Max="10">No function</Capability>
   <Capability Min="11" Max="20">White, Open</Capability>
   <Capability Min="21" Max="30">Blue, Gobo 1</Capability>
-  <Capability Min="31" Max="40">Violett, Gobo 2</Capability>
+  <Capability Min="31" Max="40">Violet, Gobo 2</Capability>
   <Capability Min="41" Max="50">Orange, Gobo 3</Capability>
   <Capability Min="51" Max="60">White, Gobo 4</Capability>
   <Capability Min="61" Max="70">White, Gobo 5</Capability>
   <Capability Min="71" Max="80">White, Open, Prism</Capability>
   <Capability Min="81" Max="90">Blue, Gobo 1, medium speed, Prism</Capability>
-  <Capability Min="91" Max="100">Violett, Gobo 2, medium speed, Prism</Capability>
+  <Capability Min="91" Max="100">Violet, Gobo 2, medium speed, Prism</Capability>
   <Capability Min="101" Max="110">Orange, Gobo 3, medium speed, Prism</Capability>
   <Capability Min="111" Max="120">White, Gobo 4, medium speed, Prism</Capability>
   <Capability Min="121" Max="130">White, Gobo 5, medium speed, Prism</Capability>

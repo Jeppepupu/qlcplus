@@ -100,7 +100,7 @@
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="15">Manual Control</Capability>
   <Capability Min="16" Max="128">Auto Program (use Speed Slider)</Capability>
-  <Capability Min="129" Max="255">Sound Controll</Capability>
+  <Capability Min="129" Max="255">Sound Control</Capability>
  </Channel>
  <Channel Name="Effect Speed">
   <Group Byte="0">Speed</Group>

@@ -66,11 +66,11 @@
  </Channel>
  <Channel Name="Programs Auto">
   <Group Byte="0">Effect</Group>
-  <Capability Min="0" Max="60">programm auto 1</Capability>
-  <Capability Min="61" Max="110">programm auto 2</Capability>
-  <Capability Min="111" Max="160">programm auto 3</Capability>
-  <Capability Min="161" Max="210">programm auto 4</Capability>
-  <Capability Min="211" Max="255">programm auto 5 (1-4)</Capability>
+  <Capability Min="0" Max="60">program auto 1</Capability>
+  <Capability Min="61" Max="110">program auto 2</Capability>
+  <Capability Min="111" Max="160">program auto 3</Capability>
+  <Capability Min="161" Max="210">program auto 4</Capability>
+  <Capability Min="211" Max="255">program auto 5 (1-4)</Capability>
  </Channel>
  <Channel Name="Speed">
   <Group Byte="0">Speed</Group>

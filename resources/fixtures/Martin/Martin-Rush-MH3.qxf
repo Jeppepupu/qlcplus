@@ -25,8 +25,8 @@
   <Capability Min="80" Max="89">Disable blackout during pan/tilt</Capability>
   <Capability Min="90" Max="99">Color Change</Capability>
   <Capability Min="100" Max="109">Disable blackout during color change</Capability>
-  <Capability Min="110" Max="119">Blackout during globo change</Capability>
-  <Capability Min="120" Max="129">Disable Blackout during globo change</Capability>
+  <Capability Min="110" Max="119">Blackout during gobo change</Capability>
+  <Capability Min="120" Max="129">Disable Blackout during gobo change</Capability>
   <Capability Min="130" Max="139">Lamp On</Capability>
   <Capability Min="140" Max="149">Pan Tilt Reset</Capability>
   <Capability Min="150" Max="159">Color Reset</Capability>

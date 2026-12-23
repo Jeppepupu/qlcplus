@@ -17,7 +17,7 @@
   <Capability Min="0" Max="15">No function</Capability>
   <Capability Min="16" Max="255">Color macros</Capability>
  </Channel>
- <Channel Name="Strobe/Speed/Sound Sensivity">
+ <Channel Name="Strobe/Speed/Sound Sensitivity">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="10">No function/Slow to fast/Off</Capability>
   <Capability Min="11" Max="15">No function/Slow to fast/Control the sound sensitivity level</Capability>
@@ -48,7 +48,7 @@
   <Channel Number="1">Green</Channel>
   <Channel Number="2">Blue</Channel>
   <Channel Number="3">Color Macros</Channel>
-  <Channel Number="4">Strobe/Speed/Sound Sensivity</Channel>
+  <Channel Number="4">Strobe/Speed/Sound Sensitivity</Channel>
   <Channel Number="5">Programs</Channel>
   <Channel Number="6">Dimmer</Channel>
   <Channel Number="7">Dimmer Speed</Channel>

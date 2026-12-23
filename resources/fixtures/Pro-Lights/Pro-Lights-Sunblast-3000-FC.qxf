@@ -680,7 +680,7 @@
   <Capability Min="111" Max="115">Fx 21</Capability>
   <Capability Min="116" Max="120">Fx 22</Capability>
   <Capability Min="121" Max="125">Fx 23</Capability>
-  <Capability Min="126" Max="205">Reserveted (Tbd)</Capability>
+  <Capability Min="126" Max="205">Reserved (Tbd)</Capability>
   <Capability Min="206" Max="255">Random Pixel (With Density)</Capability>
  </Channel>
  <Channel Name="Fx Speed">
@@ -764,7 +764,7 @@
  </Channel>
  <Channel Name="Layer1 Fx Offset">
   <Group Byte="0">Effect</Group>
-  <Capability Min="0" Max="200">Continuos Start Selections</Capability>
+  <Capability Min="0" Max="200">Continuous Start Selections</Capability>
   <Capability Min="201" Max="255">Random Distribution</Capability>
  </Channel>
  <Channel Name="Layer2 Fx">
@@ -803,7 +803,7 @@
  </Channel>
  <Channel Name="Layer2 Fx Offset">
   <Group Byte="0">Effect</Group>
-  <Capability Min="0" Max="200">Continuos Start Selections</Capability>
+  <Capability Min="0" Max="200">Continuous Start Selections</Capability>
   <Capability Min="201" Max="255">Random Distribution</Capability>
  </Channel>
  <Channel Name="Empty" Preset="NoFunction"/>

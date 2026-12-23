@@ -89,7 +89,7 @@
   <Capability Min="2" Max="7">Triple Prism Static</Capability>
   <Capability Min="8" Max="132">Rotate Clockwise from fast to slow</Capability>
   <Capability Min="133" Max="253">Rotate Counter Clockwise from slow to fast</Capability>
-  <Capability Min="254" Max="255">Triple Prisme Static</Capability>
+  <Capability Min="254" Max="255">Triple Prism Static</Capability>
  </Channel>
  <Channel Name="Iris">
   <Group Byte="0">Beam</Group>

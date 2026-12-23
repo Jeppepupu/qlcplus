@@ -101,7 +101,7 @@
  </Channel>
  <Channel Name="Pattern A maximize">
   <Group Byte="0">Effect</Group>
-  <Capability Min="0" Max="255">Set the largest pattern when zooming fromlarge to small</Capability>
+  <Capability Min="0" Max="255">Set the largest pattern when zooming from large to small</Capability>
  </Channel>
  <Channel Name="Pattern B 1">
   <Group Byte="0">Effect</Group>
@@ -185,7 +185,7 @@
  </Channel>
  <Channel Name="Pattern B maximize">
   <Group Byte="0">Effect</Group>
-  <Capability Min="0" Max="255">Set the largest pattern when zooming fromlarge to small</Capability>
+  <Capability Min="0" Max="255">Set the largest pattern when zooming from large to small</Capability>
  </Channel>
  <Channel Name="Pattern A Group">
   <Group Byte="0">Effect</Group>

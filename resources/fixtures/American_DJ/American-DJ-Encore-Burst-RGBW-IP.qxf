@@ -32,7 +32,7 @@
   <Capability Min="16" Max="22" Preset="ColorMacro" Res1="#ffc0cb">Pink</Capability>
   <Capability Min="23" Max="30" Preset="ColorMacro" Res1="#e943ff">Special rose pink</Capability>
   <Capability Min="31" Max="37" Preset="ColorMacro" Res1="#ff1eec">Fillies pink</Capability>
-  <Capability Min="38" Max="45" Preset="ColorMacro" Res1="#ff4fff">Fuschia pink</Capability>
+  <Capability Min="38" Max="45" Preset="ColorMacro" Res1="#ff4fff">Fuchsia pink</Capability>
   <Capability Min="46" Max="52" Preset="ColorMacro" Res1="#ff00ff">Surprise pink</Capability>
   <Capability Min="53" Max="60" Preset="ColorMacro" Res1="#5c74ff">Congo blue</Capability>
   <Capability Min="61" Max="67" Preset="ColorMacro" Res1="#3d57ff">Tokyo blue</Capability>
@@ -58,7 +58,7 @@
   <Capability Min="211" Max="217" Preset="ColorMacro" Res1="#ffa915">Chrome orange</Capability>
   <Capability Min="218" Max="225" Preset="ColorMacro" Res1="#ffa500">Orange</Capability>
   <Capability Min="226" Max="232" Preset="ColorMacro" Res1="#ffe45a">Gold amber</Capability>
-  <Capability Min="233" Max="240" Preset="ColorMacro" Res1="#ffed67">Millenium gold</Capability>
+  <Capability Min="233" Max="240" Preset="ColorMacro" Res1="#ffed67">Millennium gold</Capability>
   <Capability Min="241" Max="247" Preset="ColorMacro" Res1="#ffc534">Deep gold amber</Capability>
   <Capability Min="248" Max="255" Preset="ColorMacro" Res1="#ff8037">Flame red</Capability>
  </Channel>

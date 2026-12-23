@@ -87,7 +87,7 @@
  <Channel Name="Sound mode">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="50">No function</Capability>
-  <Capability Min="51" Max="255">Gradual adjustment sensivity, from 1-100%</Capability>
+  <Capability Min="51" Max="255">Gradual adjustment sensitivity, from 1-100%</Capability>
  </Channel>
  <Mode Name="6 Channel">
   <Channel Number="0">Dimmer</Channel>

@@ -52,9 +52,9 @@
   <Capability Min="73" Max="74">Colour calibration Off (default)</Capability>
   <Capability Min="75" Max="76">Colour calibration Factory</Capability>
   <Capability Min="77" Max="78">Colour calibration Customized</Capability>
-  <Capability Min="79" Max="80">Set costumized calibration at full white</Capability>
-  <Capability Min="81" Max="82">Set costumized calibration at 3200K</Capability>
-  <Capability Min="83" Max="84">Set costumized calibration at 5600K</Capability>
+  <Capability Min="79" Max="80">Set customized calibration at full white</Capability>
+  <Capability Min="81" Max="82">Set customized calibration at 3200K</Capability>
+  <Capability Min="83" Max="84">Set customized calibration at 5600K</Capability>
   <Capability Min="85" Max="86">Record customized calibration</Capability>
   <Capability Min="87" Max="88">None</Capability>
   <Capability Min="89" Max="90">Reverse mapping Off (default)</Capability>

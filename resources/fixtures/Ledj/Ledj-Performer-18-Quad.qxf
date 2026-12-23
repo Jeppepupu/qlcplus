@@ -12,7 +12,7 @@
  <Channel Name="Master dimmer" Preset="IntensityMasterDimmer"/>
  <Channel Name="Strobe speed">
   <Group Byte="0">Speed</Group>
-  <Capability Min="0" Max="255">Stobe speed</Capability>
+  <Capability Min="0" Max="255">Strobe speed</Capability>
  </Channel>
  <Channel Name="Programme">
   <Group Byte="0">Effect</Group>

@@ -92,9 +92,9 @@
   <Capability Min="6" Max="40">PAN &quot;small &gt; big&quot;</Capability>
   <Capability Min="41" Max="75">TILT &quot;small &gt; big&quot;</Capability>
   <Capability Min="76" Max="110">PAN / TILT &quot;small &gt; big&quot;</Capability>
-  <Capability Min="111" Max="145">PAN / TILT (invers) &quot;small &gt; big&quot;</Capability>
+  <Capability Min="111" Max="145">PAN / TILT (inverse) &quot;small &gt; big&quot;</Capability>
   <Capability Min="146" Max="180">Circle &quot;small &gt; big&quot;</Capability>
-  <Capability Min="181" Max="215">Circle (invers) &quot;small &gt; big&quot;</Capability>
+  <Capability Min="181" Max="215">Circle (inverse) &quot;small &gt; big&quot;</Capability>
   <Capability Min="216" Max="255">Random &quot;small &gt; big&quot;</Capability>
  </Channel>
  <Channel Name="Set dimmer curve">

@@ -12,9 +12,9 @@
  <Channel Name="On-Off">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="13" Preset="ShutterClose">Off</Capability>
-  <Capability Min="14" Max="127">Continuos CH2</Capability>
+  <Capability Min="14" Max="127">Continuous CH2</Capability>
   <Capability Min="128" Max="231">Timer-Controlled CH2,3,4</Capability>
-  <Capability Min="232" Max="255">Continuos to MAX</Capability>
+  <Capability Min="232" Max="255">Continuous to MAX</Capability>
  </Channel>
  <Channel Name="Intensity" Preset="IntensityDimmer"/>
  <Channel Name="Fog Duration">

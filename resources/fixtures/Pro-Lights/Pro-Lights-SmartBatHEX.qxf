@@ -54,7 +54,7 @@
   <Capability Min="181" Max="240">Fade Change (15 Color)</Capability>
   <Capability Min="241" Max="255">Sound Show</Capability>
  </Channel>
- <Channel Name="Auto Speed / Sound Sensivity">
+ <Channel Name="Auto Speed / Sound Sensitivity">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Speed: Slow &gt; Fast</Capability>
  </Channel>
@@ -77,7 +77,7 @@
   <Channel Number="7">Strobe</Channel>
   <Channel Number="8">Color</Channel>
   <Channel Number="9">Auto</Channel>
-  <Channel Number="10">Auto Speed / Sound Sensivity</Channel>
+  <Channel Number="10">Auto Speed / Sound Sensitivity</Channel>
   <Channel Number="11">Dimmer Mode</Channel>
  </Mode>
  <Mode Name="8 Channel">

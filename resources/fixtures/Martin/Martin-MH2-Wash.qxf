@@ -86,7 +86,7 @@
   <Capability Min="145" Max="149" Preset="ColorMacro" Res1="#ffbe00">LEE 179 - Chrome orange</Capability>
   <Capability Min="150" Max="154" Preset="ColorMacro" Res1="#fea000">LEE 105 - Orange</Capability>
   <Capability Min="155" Max="159" Preset="ColorMacro" Res1="#ff8c31">LEE 021 - Gold amber</Capability>
-  <Capability Min="160" Max="164" Preset="ColorMacro" Res1="#fe7600">LEE 778 - Millenium gold</Capability>
+  <Capability Min="160" Max="164" Preset="ColorMacro" Res1="#fe7600">LEE 778 - Millennium gold</Capability>
   <Capability Min="165" Max="169" Preset="ColorMacro" Res1="#ff5f01">LEE 135 - Deep golden amber</Capability>
   <Capability Min="170" Max="174" Preset="ColorMacro" Res1="#ff3301">LEE 164 - Flame red</Capability>
   <Capability Min="175" Max="179">Open</Capability>

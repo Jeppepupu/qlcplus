@@ -102,7 +102,7 @@
   <Capability Min="96" Max="127">Blackout during pan/tilt movement</Capability>
   <Capability Min="128" Max="159">Blackout during color changes</Capability>
   <Capability Min="160" Max="223">No function</Capability>
-  <Capability Min="224" Max="255">Blackout during pan/tile movement and color changes</Capability>
+  <Capability Min="224" Max="255">Blackout during pan/tilt movement and color changes</Capability>
  </Channel>
  <Mode Name="Standard 8bit">
   <Channel Number="0">Pan</Channel>

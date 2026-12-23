@@ -49,7 +49,7 @@
  <Channel Name="Dimmer each 5 LED Group 12" Preset="IntensityDimmer"/>
  <Channel Name="Dimmer/Speed">
   <Group Byte="0">Intensity</Group>
-  <Capability Min="0" Max="255">Dimmer 0 - 100% / speed from slow to fast whenrunning internal programs</Capability>
+  <Capability Min="0" Max="255">Dimmer 0 - 100% / speed from slow to fast when running internal programs</Capability>
  </Channel>
  <Channel Name="Red 2" Preset="IntensityRed"/>
  <Channel Name="Red 3" Preset="IntensityRed"/>

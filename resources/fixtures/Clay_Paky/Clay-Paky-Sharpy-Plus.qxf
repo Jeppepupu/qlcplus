@@ -57,7 +57,7 @@
  <Channel Name="Strobe">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="3" Preset="ShutterClose">Light OFF</Capability>
-  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="12">Stobe (slow to fast)</Capability>
+  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="12">Strobe (slow to fast)</Capability>
   <Capability Min="104" Max="107" Preset="ShutterOpen">Light ON</Capability>
   <Capability Min="108" Max="207" Preset="PulseFreqRange" Res1="0.5" Res2="12">Pulsation (slow to fast)</Capability>
   <Capability Min="208" Max="212" Preset="ShutterOpen">Light ON</Capability>

@@ -162,8 +162,8 @@
   <Capability Min="16" Max="17">KEYLOCK OFF</Capability>
   <Capability Min="18" Max="19">DIMMER CURVE LINEAR</Capability>
   <Capability Min="20" Max="21">DIMMER CURVE S-CURVE</Capability>
-  <Capability Min="22" Max="23">DIMMER CURVE SOUARE LAW</Capability>
-  <Capability Min="24" Max="25">DIMMER CURVE INVERSE SOUARE LAW</Capability>
+  <Capability Min="22" Max="23">DIMMER CURVE SQUARE LAW</Capability>
+  <Capability Min="24" Max="25">DIMMER CURVE INVERSE SQUARE LAW</Capability>
   <Capability Min="26" Max="27">DIMMER SPEED AUTO</Capability>
   <Capability Min="28" Max="29">DIMMER SPEED FAST</Capability>
   <Capability Min="30" Max="31">DIMMER SPEED MEDIUM</Capability>
@@ -172,21 +172,21 @@
   <Capability Min="36" Max="37">SPEKTRA CALIBRATION ON</Capability>
   <Capability Min="38" Max="39">SPEKTRA CALIBRATION PURE COLORS</Capability>
   <Capability Min="40" Max="41">SPEKTRA CALIBRATION OFF</Capability>
-  <Capability Min="42" Max="43">LED MODE HIGH OUALITY</Capability>
+  <Capability Min="42" Max="43">LED MODE HIGH QUALITY</Capability>
   <Capability Min="44" Max="45">LED MODE HIGH BRIGHTNESS</Capability>
   <Capability Min="46" Max="47">WHITE POINT 3200K</Capability>
   <Capability Min="48" Max="49">WHITE POINT 4000K</Capability>
   <Capability Min="50" Max="51">WHITE POINT 5600K</Capability>
   <Capability Min="52" Max="53">WHITE POINT 6000K</Capability>
   <Capability Min="54" Max="55">WHITE POINT 8000K</Capability>
-  <Capability Min="56" Max="57">LED FREOUENCY 600HZ</Capability>
-  <Capability Min="58" Max="59">LED FREOUENCY 1200HZ</Capability>
-  <Capability Min="60" Max="61">LED FREOUENCY 2000HZ</Capability>
-  <Capability Min="62" Max="63">LED FREOUENCY 4000HZ</Capability>
-  <Capability Min="64" Max="65">LED FREOUENCY 6000HZ</Capability>
-  <Capability Min="66" Max="67">LED FREOUENCY 25KHZ</Capability>
-  <Capability Min="68" Max="69">LED FREOUENCY 36KHZ</Capability>
-  <Capability Min="70" Max="71">LED FREOUENCY 40KHZ</Capability>
+  <Capability Min="56" Max="57">LED FREQUENCY 600HZ</Capability>
+  <Capability Min="58" Max="59">LED FREQUENCY 1200HZ</Capability>
+  <Capability Min="60" Max="61">LED FREQUENCY 2000HZ</Capability>
+  <Capability Min="62" Max="63">LED FREQUENCY 4000HZ</Capability>
+  <Capability Min="64" Max="65">LED FREQUENCY 6000HZ</Capability>
+  <Capability Min="66" Max="67">LED FREQUENCY 25KHZ</Capability>
+  <Capability Min="68" Max="69">LED FREQUENCY 36KHZ</Capability>
+  <Capability Min="70" Max="71">LED FREQUENCY 40KHZ</Capability>
   <Capability Min="72" Max="73">DMX FAULT HOLD</Capability>
   <Capability Min="74" Max="75">DMX FAULT BLACKOUT</Capability>
   <Capability Min="76" Max="77">DMX FAULT STAND ALONE</Capability>

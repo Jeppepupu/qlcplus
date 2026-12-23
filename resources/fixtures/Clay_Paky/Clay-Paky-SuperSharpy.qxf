@@ -47,9 +47,9 @@
   <Capability Min="104" Max="107" Preset="ShutterOpen">Light on</Capability>
   <Capability Min="108" Max="207" Preset="PulseSlowToFast">Pulse 0&lt;Max</Capability>
   <Capability Min="208" Max="212" Preset="ShutterOpen">Light on</Capability>
-  <Capability Min="213" Max="225" Preset="StrobeRandom">Ramdom Strobe Low</Capability>
-  <Capability Min="226" Max="238" Preset="StrobeRandom">Ramdom Strobe Medium</Capability>
-  <Capability Min="239" Max="251" Preset="StrobeRandom">Ramdom Strobe High</Capability>
+  <Capability Min="213" Max="225" Preset="StrobeRandom">Random Strobe Low</Capability>
+  <Capability Min="226" Max="238" Preset="StrobeRandom">Random Strobe Medium</Capability>
+  <Capability Min="239" Max="251" Preset="StrobeRandom">Random Strobe High</Capability>
   <Capability Min="252" Max="255" Preset="ShutterOpen">Light on</Capability>
  </Channel>
  <Channel Name="Dimmer" Preset="IntensityDimmer"/>

@@ -222,12 +222,12 @@
   <Group Byte="0">Maintenance</Group>
   <Capability Min="0" Max="1">No Function - Hold 3 seconds to set</Capability>
   <Capability Min="2" Max="11">RESERVED</Capability>
-  <Capability Min="12" Max="13">LED FREOUENCY 600HZ</Capability>
-  <Capability Min="14" Max="15">LED FREOUENCY 1200HZ</Capability>
-  <Capability Min="16" Max="17">LED FREOUENCY 2000HZ</Capability>
-  <Capability Min="18" Max="19">LED FREOUENCY 4000HZ</Capability>
-  <Capability Min="20" Max="21">LED FREOUENCY 6000HZ</Capability>
-  <Capability Min="22" Max="23">LED FREOUENCY 25KHZ</Capability>
+  <Capability Min="12" Max="13">LED FREQUENCY 600HZ</Capability>
+  <Capability Min="14" Max="15">LED FREQUENCY 1200HZ</Capability>
+  <Capability Min="16" Max="17">LED FREQUENCY 2000HZ</Capability>
+  <Capability Min="18" Max="19">LED FREQUENCY 4000HZ</Capability>
+  <Capability Min="20" Max="21">LED FREQUENCY 6000HZ</Capability>
+  <Capability Min="22" Max="23">LED FREQUENCY 25KHZ</Capability>
   <Capability Min="24" Max="35">RESERVED</Capability>
   <Capability Min="36" Max="37">DIMMER SPEED AUTO</Capability>
   <Capability Min="38" Max="39">DIMMER SPEED FAST</Capability>
@@ -235,8 +235,8 @@
   <Capability Min="42" Max="43">DIMMER SPEED SLOW</Capability>
   <Capability Min="44" Max="45">DIMMER CURVE LINEAR</Capability>
   <Capability Min="46" Max="47">DIMMER CURVE S-CURVE</Capability>
-  <Capability Min="48" Max="49">DIMMER CURVE SOUARE LAW</Capability>
-  <Capability Min="50" Max="51">DIMMER CURVE INV. SOUARE LAW</Capability>
+  <Capability Min="48" Max="49">DIMMER CURVE SQUARE LAW</Capability>
+  <Capability Min="50" Max="51">DIMMER CURVE INV. SQUARE LAW</Capability>
   <Capability Min="52" Max="53">DIMMER CURVE HIGH RES@LOW</Capability>
   <Capability Min="54" Max="55">DIMMER END Snap Off@ End</Capability>
   <Capability Min="56" Max="57">DIMMER END Fade Off@ End</Capability>

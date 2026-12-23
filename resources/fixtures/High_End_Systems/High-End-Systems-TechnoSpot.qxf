@@ -111,7 +111,7 @@
   <Capability Min="48" Max="79" Preset="GoboMacro" Res1="Robe/gobo00055.svg">2 - animated litho</Capability>
   <Capability Min="80" Max="111" Preset="GoboMacro" Res1="SGM-Color/gobo00562.png">3 - fusion fire, clear</Capability>
   <Capability Min="112" Max="143" Preset="GoboMacro" Res1="SGM/gobo00032.png">4 - valiant</Capability>
-  <Capability Min="144" Max="175" Preset="GoboMacro" Res1="SGM-Color/gobo00395.png">5 - Gatlin gun, indigo</Capability>
+  <Capability Min="144" Max="175" Preset="GoboMacro" Res1="SGM-Color/gobo00395.png">5 - Gatling gun, indigo</Capability>
   <Capability Min="176" Max="207" Preset="GoboMacro" Res1="Robe/gobo00016.svg">6 - multidot</Capability>
   <Capability Min="208" Max="255" Preset="GoboMacro" Res1="Others/open.svg">Open</Capability>
  </Channel>

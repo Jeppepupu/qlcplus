@@ -52,9 +52,9 @@
   <Capability Min="104" Max="111">Gobo Shake 5</Capability>
   <Capability Min="112" Max="119">Gobo Shake 6</Capability>
   <Capability Min="120" Max="127">Gobo Shake 7</Capability>
-  <Capability Min="128" Max="189">Gobo Whell Rotation Slow to Fast CW</Capability>
-  <Capability Min="190" Max="193">Gobo Whell Rotation Stop</Capability>
-  <Capability Min="194" Max="255">Gobo Whell Rotation Slow to Fast CCW</Capability>
+  <Capability Min="128" Max="189">Gobo Wheel Rotation Slow to Fast CW</Capability>
+  <Capability Min="190" Max="193">Gobo Wheel Rotation Stop</Capability>
+  <Capability Min="194" Max="255">Gobo Wheel Rotation Slow to Fast CCW</Capability>
  </Channel>
  <Channel Name="Shutter" Preset="ShutterStrobeSlowFast"/>
  <Channel Name="Dimmer" Preset="IntensityMasterDimmer"/>

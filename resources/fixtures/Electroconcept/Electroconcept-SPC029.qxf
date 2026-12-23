@@ -79,7 +79,7 @@
  </Channel>
  <Channel Name="Adjust">
   <Group Byte="0">Effect</Group>
-  <Capability Min="0" Max="255">Dimmer (ch1 0~79) / Speed (ch1 80~209) / Sensivity (ch1 210~255)</Capability>
+  <Capability Min="0" Max="255">Dimmer (ch1 0~79) / Speed (ch1 80~209) / Sensitivity (ch1 210~255)</Capability>
  </Channel>
  <Mode Name="d-p1 (4 CHS)">
   <Channel Number="0">Master Dimmer</Channel>

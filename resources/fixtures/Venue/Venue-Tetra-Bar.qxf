@@ -17,7 +17,7 @@
   <Group Byte="0">Intensity</Group>
   <Capability Min="0" Max="127">Master Dimmer</Capability>
   <Capability Min="128" Max="227" Preset="StrobeSlowToFast">Strobe (128=slow, 227=max speed, 23Hz)</Capability>
-  <Capability Min="228" Max="255" Preset="LampOn">Master Dimme at 100%, Strobe off</Capability>
+  <Capability Min="228" Max="255" Preset="LampOn">Master Dimmer at 100%, Strobe off</Capability>
  </Channel>
  <Channel Name="Dimmer" Preset="IntensityMasterDimmer"/>
  <Channel Name="Strobe" Preset="ShutterStrobeSlowFast"/>
@@ -29,7 +29,7 @@
   <Group Byte="0">Intensity</Group>
   <Capability Min="0" Max="127">Master Dimmer</Capability>
   <Capability Min="128" Max="227" Preset="StrobeSlowToFast">Strobe (128=slow, 227=max speed, 23Hz)</Capability>
-  <Capability Min="228" Max="255" Preset="LampOn">Master Dimme at 100%, Strobe off</Capability>
+  <Capability Min="228" Max="255" Preset="LampOn">Master Dimmer at 100%, Strobe off</Capability>
  </Channel>
  <Channel Name="Dimmer 1" Preset="IntensityDimmer"/>
  <Channel Name="Strobe 1" Preset="ShutterStrobeSlowFast"/>
@@ -41,7 +41,7 @@
   <Group Byte="0">Intensity</Group>
   <Capability Min="0" Max="127">Master Dimmer</Capability>
   <Capability Min="128" Max="227" Preset="StrobeSlowToFast">Strobe (128=slow, 227=max speed, 23Hz)</Capability>
-  <Capability Min="228" Max="255" Preset="LampOn">Master Dimme at 100%, Strobe off</Capability>
+  <Capability Min="228" Max="255" Preset="LampOn">Master Dimmer at 100%, Strobe off</Capability>
  </Channel>
  <Channel Name="Dimmer 2" Preset="IntensityDimmer"/>
  <Channel Name="Strobe 2" Preset="ShutterStrobeSlowFast"/>
@@ -53,7 +53,7 @@
   <Group Byte="0">Intensity</Group>
   <Capability Min="0" Max="127">Master Dimmer</Capability>
   <Capability Min="128" Max="227" Preset="StrobeSlowToFast">Strobe (128=slow, 227=max speed, 23Hz)</Capability>
-  <Capability Min="228" Max="255" Preset="LampOn">Master Dimme at 100%, Strobe off</Capability>
+  <Capability Min="228" Max="255" Preset="LampOn">Master Dimmer at 100%, Strobe off</Capability>
  </Channel>
  <Channel Name="Dimmer 3" Preset="IntensityDimmer"/>
  <Channel Name="Strobe 3" Preset="ShutterStrobeSlowFast"/>
@@ -65,7 +65,7 @@
   <Group Byte="0">Intensity</Group>
   <Capability Min="0" Max="127">Master Dimmer</Capability>
   <Capability Min="128" Max="227" Preset="StrobeSlowToFast">Strobe (128=slow, 227=max speed, 23Hz)</Capability>
-  <Capability Min="228" Max="255" Preset="LampOn">Master Dimme at 100%, Strobe off</Capability>
+  <Capability Min="228" Max="255" Preset="LampOn">Master Dimmer at 100%, Strobe off</Capability>
  </Channel>
  <Channel Name="Dimmer 4" Preset="IntensityDimmer"/>
  <Channel Name="Strobe 4" Preset="ShutterStrobeSlowFast"/>

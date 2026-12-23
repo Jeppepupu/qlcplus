@@ -94,8 +94,8 @@
  <Channel Name="Function channel 6 mode 6">
   <Group Byte="0">Intensity</Group>
   <Capability Min="0" Max="0">Pres-set colour In channel 1-4</Capability>
-  <Capability Min="1" Max="128">Music control (microphone sensivity 0-100%)</Capability>
-  <Capability Min="129" Max="255">Strob</Capability>
+  <Capability Min="1" Max="128">Music control (microphone sensitivity 0-100%)</Capability>
+  <Capability Min="129" Max="255">Strobe</Capability>
  </Channel>
  <Channel Name="Red Light 1+2" Preset="IntensityRed"/>
  <Channel Name="Red Light 3+4" Preset="IntensityRed"/>

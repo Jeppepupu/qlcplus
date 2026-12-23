@@ -22,7 +22,7 @@
  <Channel Name="CTO Color" Preset="ColorCTOMixer"/>
  <Channel Name="CTO Color Fine (16bit)">
   <Group Byte="1">Colour</Group>
-  <Capability Min="0" Max="255">CTO Fine Adjustement</Capability>
+  <Capability Min="0" Max="255">CTO Fine Adjustment</Capability>
  </Channel>
  <Channel Name="Color Wheel">
   <Group Byte="0">Colour</Group>
@@ -45,7 +45,7 @@
   <Capability Min="190" Max="193" Preset="RotationStop">No Rotation</Capability>
   <Capability Min="194" Max="255" Preset="RotationCounterClockwiseSlowToFast">Counterclockwise COLOR Rotation from slow to fast</Capability>
  </Channel>
- <Channel Name="Color Wheel Fine Adjustement (16bit)" Preset="ColorWheelFine"/>
+ <Channel Name="Color Wheel Fine Adjustment (16bit)" Preset="ColorWheelFine"/>
  <Channel Name="Rotating Gobos, Continuous Rotation (Gobo Wheel 1)">
   <Group Byte="0">Gobo</Group>
   <Capability Min="0" Max="10" Preset="GoboMacro" Res1="Others/open.svg">Beam Mode open</Capability>
@@ -317,7 +317,7 @@
   <Channel Number="10">CTO Color</Channel>
   <Channel Number="11">CTO Color Fine (16bit)</Channel>
   <Channel Number="12">Color Wheel</Channel>
-  <Channel Number="13">Color Wheel Fine Adjustement (16bit)</Channel>
+  <Channel Number="13">Color Wheel Fine Adjustment (16bit)</Channel>
   <Channel Number="14">Rotating Gobos, Continuous Rotation (Gobo Wheel 1)</Channel>
   <Channel Number="15" ActsOn="14">Rotating Gobos, Index Rotation (Gobo Wheel 1)</Channel>
   <Channel Number="16" ActsOn="15">Rotating Gobos, Fine Index Rotation (Gobo Wheel 1) (16bit)</Channel>

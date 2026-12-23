@@ -25,7 +25,7 @@
  <Channel Name="Layer 1 Strobe">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="3" Preset="ShutterClose">Light Off</Capability>
-  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="25">Stobe Frequency from slow (1Hz) to fast (25Hz)</Capability>
+  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="25">Strobe Frequency from slow (1Hz) to fast (25Hz)</Capability>
   <Capability Min="104" Max="107" Preset="ShutterOpen">Light On</Capability>
   <Capability Min="108" Max="207" Preset="PulseFreqRange" Res1="0.5" Res2="25">Pulsation from slow (0.5Hz) to fast (25Hz)</Capability>
   <Capability Min="208" Max="212" Preset="ShutterOpen">Light On</Capability>
@@ -82,7 +82,7 @@
   <Capability Min="222" Max="232">PWM frequency=6000Hz</Capability>
   <Capability Min="233" Max="243">PWM frequency=25000Hz</Capability>
   <Capability Min="244" Max="248">Display off (default)</Capability>
-  <Capability Min="249" Max="253">Dipaly On</Capability>
+  <Capability Min="249" Max="253">Display On</Capability>
   <Capability Min="254" Max="255">Default function recall</Capability>
  </Channel>
  <Channel Name="Layer 3 Strobe Engine">
@@ -93,7 +93,7 @@
   <Capability Min="86" Max="128">Ramp Up to Down</Capability>
   <Capability Min="129" Max="171">Random</Capability>
   <Capability Min="172" Max="214">Lightning</Capability>
-  <Capability Min="215" Max="255">Spikes (fals over low light)</Capability>
+  <Capability Min="215" Max="255">Spikes (falls over low light)</Capability>
  </Channel>
  <Channel Name="Layer 3 Strobe Engine Dimmer" Preset="IntensityDimmer"/>
  <Channel Name="Layer 3 Strobe Engine Duration">
@@ -149,7 +149,7 @@
  <Channel Name="Layer 2 Shape Strobe">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="3" Preset="ShutterClose">Light Off</Capability>
-  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="25">Stobe Frequency from slow (1Hz) to fast (25Hz)</Capability>
+  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="25">Strobe Frequency from slow (1Hz) to fast (25Hz)</Capability>
   <Capability Min="104" Max="107" Preset="ShutterOpen">Light On</Capability>
   <Capability Min="108" Max="207" Preset="PulseFreqRange" Res1="0.5" Res2="25">Pulsation from slow (0.5Hz) to fast (25Hz)</Capability>
   <Capability Min="208" Max="212" Preset="ShutterOpen">Light On</Capability>
@@ -175,7 +175,7 @@
  <Channel Name="Layer 2 Background Strobe">
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="3" Preset="ShutterClose">Light Off</Capability>
-  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="25">Stobe Frequency from slow (1Hz) to fast (25Hz)</Capability>
+  <Capability Min="4" Max="103" Preset="StrobeFreqRange" Res1="1" Res2="25">Strobe Frequency from slow (1Hz) to fast (25Hz)</Capability>
   <Capability Min="104" Max="107" Preset="ShutterOpen">Light On</Capability>
   <Capability Min="108" Max="207" Preset="PulseFreqRange" Res1="0.5" Res2="25">Pulsation from slow (0.5Hz) to fast (25Hz)</Capability>
   <Capability Min="208" Max="212" Preset="ShutterOpen">Light On</Capability>

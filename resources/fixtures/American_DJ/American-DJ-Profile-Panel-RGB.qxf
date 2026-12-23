@@ -23,11 +23,11 @@
   <Capability Min="40" Max="47">Light Red</Capability>
   <Capability Min="48" Max="55">Medium Red</Capability>
   <Capability Min="56" Max="63">Medium Pink</Capability>
-  <Capability Min="64" Max="71">Boardway Pink</Capability>
+  <Capability Min="64" Max="71">Broadway Pink</Capability>
   <Capability Min="72" Max="79">Follies Pink</Capability>
   <Capability Min="80" Max="87">Light Lavender</Capability>
   <Capability Min="88" Max="95">Special Lavender</Capability>
-  <Capability Min="96" Max="103">Lavendar</Capability>
+  <Capability Min="96" Max="103">Lavender</Capability>
   <Capability Min="104" Max="111">Indigo</Capability>
   <Capability Min="112" Max="119">Hemsley Blue</Capability>
   <Capability Min="120" Max="127">Tipton Blue</Capability>

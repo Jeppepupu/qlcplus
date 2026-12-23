@@ -70,7 +70,7 @@
   <Capability Min="45" Max="47">Dimmer curve = Soft</Capability>
   <Capability Min="48" Max="56">No function</Capability>
   <Capability Min="57" Max="59">Display auto-off</Capability>
-  <Capability Min="60" Max="62">Display permantently on</Capability>
+  <Capability Min="60" Max="62">Display permanently on</Capability>
   <Capability Min="63" Max="65">Display invert off</Capability>
   <Capability Min="66" Max="68">Display invert on</Capability>
   <Capability Min="69" Max="71">No function</Capability>

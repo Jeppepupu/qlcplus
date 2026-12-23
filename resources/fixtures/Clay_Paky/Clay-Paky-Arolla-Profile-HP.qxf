@@ -129,7 +129,7 @@
  <Channel Name="Blade 1 Swivelling">
   <Group Byte="0">Beam</Group>
   <Capability Min="0" Max="127">Swivelling from -25° to 0°</Capability>
-  <Capability Min="128" Max="129">0 degress</Capability>
+  <Capability Min="128" Max="129">0 degrees</Capability>
   <Capability Min="130" Max="255">Swivelling from 0° to +25°</Capability>
  </Channel>
  <Channel Name="Blade 2">
@@ -139,7 +139,7 @@
  <Channel Name="Blade 2 Swivelling">
   <Group Byte="0">Beam</Group>
   <Capability Min="0" Max="127">Swivelling from -25° to 0°</Capability>
-  <Capability Min="128" Max="129">0 degress</Capability>
+  <Capability Min="128" Max="129">0 degrees</Capability>
   <Capability Min="130" Max="255">Swivelling from 0° to +25°</Capability>
  </Channel>
  <Channel Name="Blade 3">
@@ -149,7 +149,7 @@
  <Channel Name="Blade 3 Swivelling">
   <Group Byte="0">Beam</Group>
   <Capability Min="0" Max="127">Swivelling from -25° to 0°</Capability>
-  <Capability Min="128" Max="129">0 degress</Capability>
+  <Capability Min="128" Max="129">0 degrees</Capability>
   <Capability Min="130" Max="255">Swivelling from 0° to +25°</Capability>
  </Channel>
  <Channel Name="Blade 4">
@@ -159,7 +159,7 @@
  <Channel Name="Blade 4 Swivelling">
   <Group Byte="0">Beam</Group>
   <Capability Min="0" Max="127">Swivelling from -25° to 0°</Capability>
-  <Capability Min="128" Max="129">0 degress</Capability>
+  <Capability Min="128" Max="129">0 degrees</Capability>
   <Capability Min="130" Max="255">Swivelling from 0° to +25°</Capability>
  </Channel>
  <Channel Name="Framing Rotation">

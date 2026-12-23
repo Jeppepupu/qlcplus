@@ -44,7 +44,7 @@
   <Capability Min="20" Max="39">CTC function on channel 14 (2000K to 8000K)</Capability>
   <Capability Min="40" Max="59">Forward Spin on channel 14 (slow to fast)</Capability>
   <Capability Min="60" Max="79">Reverse Spin on channel 14 (slow to fast)</Capability>
-  <Capability Min="80" Max="99">Continuos color on channel 14</Capability>
+  <Capability Min="80" Max="99">Continuous color on channel 14</Capability>
   <Capability Min="100" Max="255">TBD</Capability>
  </Channel>
  <Channel Name="Color control">

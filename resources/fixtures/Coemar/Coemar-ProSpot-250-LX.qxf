@@ -96,7 +96,7 @@
   <Capability Min="10" Max="249">Gobo shake slow - fast</Capability>
   <Capability Min="250" Max="255">Blackout during movements</Capability>
  </Channel>
- <Channel Name="Gobo shake amplitute">
+ <Channel Name="Gobo shake amplitude">
   <Group Byte="0">Gobo</Group>
   <Capability Min="0" Max="23">Gobo shake size 1 (maximum)</Capability>
   <Capability Min="24" Max="47">Gobo shake size 2</Capability>
@@ -204,7 +204,7 @@
   <Channel Number="11">Prism</Channel>
   <Channel Number="12">Colors</Channel>
   <Channel Number="13">Gobo shake / Blackout effect</Channel>
-  <Channel Number="14">Gobo shake amplitute</Channel>
+  <Channel Number="14">Gobo shake amplitude</Channel>
   <Channel Number="15">Lamp on / Motor reset (hold 6s)</Channel>
  </Mode>
  <Mode Name="ProSpot emulation">

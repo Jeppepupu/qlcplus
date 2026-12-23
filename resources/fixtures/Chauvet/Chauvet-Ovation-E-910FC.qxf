@@ -44,7 +44,7 @@
   <Capability Min="100" Max="107" Preset="ColorMacro" Res1="#f15e3c">Salmon</Capability>
   <Capability Min="108" Max="115" Preset="ColorMacro" Res1="#ee2835">Deep Salmon</Capability>
   <Capability Min="116" Max="121" Preset="ColorMacro" Res1="#e64e9d">Middle Rose</Capability>
-  <Capability Min="122" Max="130" Preset="ColorMacro" Res1="#af55a1">Fisher Fuschia</Capability>
+  <Capability Min="122" Max="130" Preset="ColorMacro" Res1="#af55a1">Fisher Fuchsia</Capability>
   <Capability Min="131" Max="138" Preset="ColorMacro" Res1="#ddc8e1">Special Lavender</Capability>
   <Capability Min="139" Max="146" Preset="ColorMacro" Res1="#62acde">Light Steel Blue</Capability>
   <Capability Min="147" Max="154" Preset="ColorMacro" Res1="#46a3db">Blue Bell</Capability>

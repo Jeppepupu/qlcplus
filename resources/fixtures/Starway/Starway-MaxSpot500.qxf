@@ -41,14 +41,14 @@
   <Capability Min="80" Max="89">Gobo 8</Capability>
   <Capability Min="90" Max="99">Gobo 9</Capability>
   <Capability Min="100" Max="114">Shake Gobo 9</Capability>
-  <Capability Min="115" Max="129">Shake Gogo 8</Capability>
-  <Capability Min="130" Max="144">Shake Gogo 7</Capability>
-  <Capability Min="145" Max="159">Shake Gogo 6</Capability>
-  <Capability Min="160" Max="174">Shake Gogo 5</Capability>
-  <Capability Min="175" Max="189">Shake Gogo 4</Capability>
-  <Capability Min="190" Max="204">Shake Gogo 3</Capability>
-  <Capability Min="205" Max="219">Shake Gogo 2</Capability>
-  <Capability Min="220" Max="234">Shake Gogo 1</Capability>
+  <Capability Min="115" Max="129">Shake Gobo 8</Capability>
+  <Capability Min="130" Max="144">Shake Gobo 7</Capability>
+  <Capability Min="145" Max="159">Shake Gobo 6</Capability>
+  <Capability Min="160" Max="174">Shake Gobo 5</Capability>
+  <Capability Min="175" Max="189">Shake Gobo 4</Capability>
+  <Capability Min="190" Max="204">Shake Gobo 3</Capability>
+  <Capability Min="205" Max="219">Shake Gobo 2</Capability>
+  <Capability Min="220" Max="234">Shake Gobo 1</Capability>
   <Capability Min="235" Max="255">Gobo wheel rotation</Capability>
  </Channel>
  <Channel Name="Rotating Gobo">

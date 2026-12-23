@@ -198,7 +198,7 @@
   <Capability Min="0" Max="255">Adjust</Capability>
  </Channel>
  <Channel Name="Pan Fine (16-bit Extended Function)" Preset="PositionPanFine"/>
- <Channel Name="Tile Fine (16-bit Extended Function)" Preset="PositionTiltFine"/>
+ <Channel Name="Tilt Fine (16-bit Extended Function)" Preset="PositionTiltFine"/>
  <Channel Name="Gobo Rotation Fine (16-bit Extended Function)">
   <Group Byte="1">Gobo</Group>
   <Capability Min="0" Max="255">Adjust</Capability>
@@ -237,7 +237,7 @@
   <Channel Number="13">Prism Rotation</Channel>
   <Channel Number="14">Pan &amp; Tilt Speed (Extended Function)</Channel>
   <Channel Number="15">Pan Fine (16-bit Extended Function)</Channel>
-  <Channel Number="16">Tile Fine (16-bit Extended Function)</Channel>
+  <Channel Number="16">Tilt Fine (16-bit Extended Function)</Channel>
   <Channel Number="17">Gobo Rotation Fine (16-bit Extended Function)</Channel>
   <Channel Number="18">Control (When Extended functions are Invalid, Shift This Channel to 15th Channel.)</Channel>
  </Mode>

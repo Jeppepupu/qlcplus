@@ -28,7 +28,7 @@
  <Channel Name="Blue4" Preset="IntensityBlue"/>
  <Channel Name="Colors/Programs">
   <Group Byte="0">Effect</Group>
-  <Capability Min="0" Max="9">No Funtion</Capability>
+  <Capability Min="0" Max="9">No Function</Capability>
   <Capability Min="10" Max="19">Red</Capability>
   <Capability Min="20" Max="29">Yellow</Capability>
   <Capability Min="30" Max="39">Green</Capability>

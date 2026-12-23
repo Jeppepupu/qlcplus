@@ -112,13 +112,13 @@
   <Capability Min="70" Max="79">Pan &amp; Tilt Motor Reset</Capability>
   <Capability Min="80" Max="89">Focus Motor Reset</Capability>
   <Capability Min="90" Max="99">All Motors Reset</Capability>
-  <Capability Min="100" Max="119">Internal Program 1 (Scene 1-8 of EEPRO)</Capability>
-  <Capability Min="120" Max="139">Internal Program 2 (Scene 9-16 of EEPRO)</Capability>
-  <Capability Min="140" Max="159">Internal Program 3 (Scene 17-24 of EEPRO)</Capability>
-  <Capability Min="160" Max="179">Internal Program 4 (Scene 25-32 of EEPRO)</Capability>
-  <Capability Min="180" Max="199">Internal Program 5 (Scene 33-40 of EEPRO)</Capability>
-  <Capability Min="200" Max="219">Internal Program 6 (Scene 41-48 of EEPRO)</Capability>
-  <Capability Min="220" Max="239">Internal Program 7 (Scene 49-56 of EEPRO)</Capability>
+  <Capability Min="100" Max="119">Internal Program 1 (Scene 1-8 of EEPROM)</Capability>
+  <Capability Min="120" Max="139">Internal Program 2 (Scene 9-16 of EEPROM)</Capability>
+  <Capability Min="140" Max="159">Internal Program 3 (Scene 17-24 of EEPROM)</Capability>
+  <Capability Min="160" Max="179">Internal Program 4 (Scene 25-32 of EEPROM)</Capability>
+  <Capability Min="180" Max="199">Internal Program 5 (Scene 33-40 of EEPROM)</Capability>
+  <Capability Min="200" Max="219">Internal Program 6 (Scene 41-48 of EEPROM)</Capability>
+  <Capability Min="220" Max="239">Internal Program 7 (Scene 49-56 of EEPROM)</Capability>
   <Capability Min="240" Max="255">No function</Capability>
  </Channel>
  <Channel Name="Pan Fine 16-bit" Preset="PositionPanFine"/>

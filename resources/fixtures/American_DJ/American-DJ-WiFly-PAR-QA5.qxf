@@ -51,7 +51,7 @@
    <Alias Mode="8 ch" Channel="Color Macros" With="Color Fade"/>
   </Capability>
   <Capability Min="205" Max="255" Preset="Alias">Auto run mode
-   <Alias Mode="8 ch" Channel="Strobing" With="Sound Sensivity"/>
+   <Alias Mode="8 ch" Channel="Strobing" With="Sound Sensitivity"/>
    <Alias Mode="8 ch" Channel="Color Macros" With="Sound Active"/>
   </Capability>
  </Channel>
@@ -116,10 +116,10 @@
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Speed slow - fast</Capability>
  </Channel>
- <Channel Name="Sound Sensivity">
+ <Channel Name="Sound Sensitivity">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="31">no function</Capability>
-  <Capability Min="32" Max="255">Sound Sensivity low - high</Capability>
+  <Capability Min="32" Max="255">Sound Sensitivity low - high</Capability>
  </Channel>
  <Mode Name="1 channel">
   <Channel Number="0">Color Macros</Channel>

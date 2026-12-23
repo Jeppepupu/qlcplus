@@ -130,7 +130,7 @@
   <Capability Min="6" Max="47">PAN „small &gt; big“</Capability>
   <Capability Min="48" Max="89">TILT „small &gt; big“</Capability>
   <Capability Min="90" Max="131">PAN / TILT „small &gt; big“</Capability>
-  <Capability Min="132" Max="173">PAN / TILT (invers) „small &gt; big“</Capability>
+  <Capability Min="132" Max="173">PAN / TILT (inverse) „small &gt; big“</Capability>
   <Capability Min="174" Max="215">Ellipse „small &gt; big“</Capability>
   <Capability Min="216" Max="255">Random „small &gt; big“</Capability>
  </Channel>

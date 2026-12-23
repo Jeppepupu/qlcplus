@@ -47,7 +47,7 @@
   <Capability Min="57" Max="79" Preset="RampDownSlowToFast">Ramp Down Random, From Slow to Fast</Capability>
   <Capability Min="80" Max="102" Preset="StrobeRandomSlowToFast">Random Strobe Effect, From Slow to Fast</Capability>
   <Capability Min="103" Max="127">Strobe Break Effect, 5sec to 1sec (Very Short Flash)</Capability>
-  <Capability Min="128" Max="250" Preset="StrobeFreqRange" Res1="0" Res2="20">Strobe, From Sow to Fast 0-20Hz</Capability>
+  <Capability Min="128" Max="250" Preset="StrobeFreqRange" Res1="0" Res2="20">Strobe, From Slow to Fast 0-20Hz</Capability>
   <Capability Min="251" Max="255" Preset="ShutterOpen">Strobe Open</Capability>
  </Channel>
  <Channel Name="Auto Program">

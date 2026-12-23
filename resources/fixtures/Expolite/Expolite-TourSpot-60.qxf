@@ -13,7 +13,7 @@
   <Group Byte="0">Shutter</Group>
   <Capability Min="0" Max="10" Preset="ShutterClose">Shutter off</Capability>
   <Capability Min="11" Max="39" Preset="ShutterOpen">Shutter on</Capability>
-  <Capability Min="40" Max="240" Preset="StrobeSlowToFast">Stobe, slow to fast</Capability>
+  <Capability Min="40" Max="240" Preset="StrobeSlowToFast">Strobe, slow to fast</Capability>
   <Capability Min="241" Max="245" Preset="ShutterOpen">Shutter on</Capability>
   <Capability Min="246" Max="250" Preset="ResetAll">Reset</Capability>
   <Capability Min="251" Max="255" Preset="ShutterOpen">Shutter on</Capability>

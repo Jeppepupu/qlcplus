@@ -69,9 +69,9 @@
   <Capability Min="6" Max="40" Preset="SmallToBig">Pan (Small to Big)</Capability>
   <Capability Min="41" Max="75" Preset="SmallToBig">Tilt (Small to Big)</Capability>
   <Capability Min="76" Max="110" Preset="SmallToBig">Pan / Tilt (Small to Big)</Capability>
-  <Capability Min="111" Max="145" Preset="SmallToBig">Pan / Tilt Invers (Small to Big)</Capability>
+  <Capability Min="111" Max="145" Preset="SmallToBig">Pan / Tilt Inverse (Small to Big)</Capability>
   <Capability Min="146" Max="180" Preset="SmallToBig">Circle (Small to Big)</Capability>
-  <Capability Min="181" Max="215" Preset="SmallToBig">Circle Invers (Small to Big)</Capability>
+  <Capability Min="181" Max="215" Preset="SmallToBig">Circle Inverse (Small to Big)</Capability>
   <Capability Min="216" Max="255" Preset="SmallToBig">Random (Small to Big)</Capability>
  </Channel>
  <Channel Name="Pan/Tilt speed" Preset="SpeedPanTiltFastSlow"/>

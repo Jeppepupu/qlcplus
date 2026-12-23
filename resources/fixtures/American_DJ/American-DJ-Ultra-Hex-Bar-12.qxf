@@ -23,7 +23,7 @@
   <Capability Min="12" Max="15" Preset="ColorMacro" Res1="#0000ff">B: Blue</Capability>
   <Capability Min="16" Max="19" Preset="ColorMacro" Res1="#eeeedd">W: Warmwhite</Capability>
   <Capability Min="20" Max="23" Preset="ColorMacro" Res1="#ffbf00">A: Amber</Capability>
-  <Capability Min="24" Max="27" Preset="ColorMacro" Res1="#100050">V: Violett</Capability>
+  <Capability Min="24" Max="27" Preset="ColorMacro" Res1="#100050">V: Violet</Capability>
   <Capability Min="28" Max="31" Preset="ColorMacro" Res1="#dddd11">RG: Yellow</Capability>
   <Capability Min="32" Max="35" Preset="ColorMacro" Res1="#ee00cc">RB: Magenta</Capability>
   <Capability Min="36" Max="39" Preset="ColorMacro" Res1="#ff8888">RW: Rose</Capability>

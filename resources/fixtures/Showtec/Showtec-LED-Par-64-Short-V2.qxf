@@ -28,7 +28,7 @@
   <Capability Min="108" Max="143">Program 4: Red fading</Capability>
   <Capability Min="144" Max="179">Program 5: Green fading</Capability>
   <Capability Min="180" Max="215">Program 6: Blue fading</Capability>
-  <Capability Min="216" Max="255">Sound active (Ch 2 is audio sensivity)</Capability>
+  <Capability Min="216" Max="255">Sound active (Ch 2 is audio sensitivity)</Capability>
  </Channel>
  <Channel Name="Speed / Sensitivity">
   <Group Byte="0">Speed</Group>

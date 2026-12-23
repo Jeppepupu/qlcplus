@@ -14,7 +14,7 @@
  <Channel Name="Blue" Preset="IntensityBlue"/>
  <Channel Name="Color Macro">
   <Group Byte="0">Colour</Group>
-  <Capability Min="0" Max="15">No Funtion</Capability>
+  <Capability Min="0" Max="15">No Function</Capability>
   <Capability Min="16" Max="25">Color 1</Capability>
   <Capability Min="26" Max="38">Color 2</Capability>
   <Capability Min="39" Max="51">Color 3</Capability>

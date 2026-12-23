@@ -24,7 +24,7 @@
   <Capability Min="14" Max="26">blue</Capability>
   <Capability Min="27" Max="39">yellow</Capability>
   <Capability Min="40" Max="52">green</Capability>
-  <Capability Min="53" Max="64">blu white</Capability>
+  <Capability Min="53" Max="64">blue white</Capability>
   <Capability Min="65" Max="77">orange</Capability>
   <Capability Min="78" Max="90">pink</Capability>
   <Capability Min="91" Max="103">magenta</Capability>
@@ -86,7 +86,7 @@
   <Capability Min="32" Max="63">Show1 High</Capability>
   <Capability Min="64" Max="95">Show1 Medium</Capability>
   <Capability Min="96" Max="127">Show1 Slow</Capability>
-  <Capability Min="128" Max="159">Show2 Hight</Capability>
+  <Capability Min="128" Max="159">Show2 High</Capability>
   <Capability Min="160" Max="191">Show2 Medium</Capability>
   <Capability Min="192" Max="223">Show2 Slow</Capability>
   <Capability Min="224" Max="240">Music Show 1</Capability>

@@ -195,7 +195,7 @@
   <Capability Min="56" Max="56">Syncopation</Capability>
   <Capability Min="57" Max="57">Bumping 1</Capability>
   <Capability Min="58" Max="58">Bumping 2</Capability>
-  <Capability Min="59" Max="59">Bumpoing 3</Capability>
+  <Capability Min="59" Max="59">Bumping 3</Capability>
   <Capability Min="60" Max="60">Vertical pixel scrolling</Capability>
   <Capability Min="61" Max="61">Random vertical section</Capability>
   <Capability Min="62" Max="62">Random central section</Capability>
@@ -239,7 +239,7 @@
   <Capability Min="0" Max="255">Min &lt; Max</Capability>
  </Channel>
  <Channel Name="Foreground Strobe" Preset="ShutterStrobeSlowFast"/>
- <Channel Name="Background Stobe" Preset="ShutterStrobeSlowFast"/>
+ <Channel Name="Background Strobe" Preset="ShutterStrobeSlowFast"/>
  <Channel Name="Background Select">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="8">No selection</Capability>
@@ -749,7 +749,7 @@
   <Channel Number="29">Shape Transition</Channel>
   <Channel Number="30">Shape Offset</Channel>
   <Channel Number="31">Foreground Strobe</Channel>
-  <Channel Number="32">Background Stobe</Channel>
+  <Channel Number="32">Background Strobe</Channel>
   <Channel Number="33">Background Select</Channel>
  </Mode>
  <Mode Name="Standard">

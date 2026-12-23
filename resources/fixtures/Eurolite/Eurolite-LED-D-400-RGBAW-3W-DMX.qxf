@@ -44,7 +44,7 @@
   <Capability Min="150" Max="154">R+G+B+W+A</Capability>
   <Capability Min="155" Max="200" Preset="GoboMacro" Res1="Others/rainbow.png">Colorchange (increasing speed)</Capability>
   <Capability Min="201" Max="250" Preset="GoboMacro" Res1="Others/rainbow.png">Color fade (increasing speed)</Capability>
-  <Capability Min="251" Max="255">Soundcontrolled (CH2: Sensivity)</Capability>
+  <Capability Min="251" Max="255">Soundcontrolled (CH2: Sensitivity)</Capability>
  </Channel>
  <Channel Name="Strobe" Preset="ShutterStrobeSlowFast"/>
  <Channel Name="Motor speed" Preset="SpeedTiltSlowFast"/>

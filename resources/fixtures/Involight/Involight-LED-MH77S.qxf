@@ -41,7 +41,7 @@
   <Capability Min="75" Max="79" Preset="ColorDoubleMacro" Res1="#0000ff" Res2="#ff007f">Blue &amp; Magenta</Capability>
   <Capability Min="80" Max="84" Preset="ColorMacro" Res1="#ff007f">Magenta</Capability>
   <Capability Min="85" Max="89" Preset="ColorDoubleMacro" Res1="#ff007f" Res2="#ffffff">Magenta &amp; White</Capability>
-  <Capability Min="90" Max="255" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow with speed controll</Capability>
+  <Capability Min="90" Max="255" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow with speed control</Capability>
  </Channel>
  <Channel Name="Gobo Wheel">
   <Group Byte="0">Gobo</Group>
@@ -67,9 +67,9 @@
  <Channel Name="Gobo Rotation">
   <Group Byte="0">Gobo</Group>
   <Capability Min="0" Max="63">Fix rotation 0-360</Capability>
-  <Capability Min="64" Max="127">Rotation CW, speed controll</Capability>
-  <Capability Min="128" Max="191">Rotation CCW, speed controll</Capability>
-  <Capability Min="192" Max="255">CW-CCW rotation, speed controll</Capability>
+  <Capability Min="64" Max="127">Rotation CW, speed control</Capability>
+  <Capability Min="128" Max="191">Rotation CCW, speed control</Capability>
+  <Capability Min="192" Max="255">CW-CCW rotation, speed control</Capability>
  </Channel>
  <Channel Name="Focus" Preset="BeamFocusNearFar"/>
  <Channel Name="Prism">
@@ -80,14 +80,14 @@
  <Channel Name="Prism Rotation">
   <Group Byte="0">Prism</Group>
   <Capability Min="0" Max="63">Fix position 0-360</Capability>
-  <Capability Min="64" Max="127">CW-CCW rotation, speed controll</Capability>
-  <Capability Min="128" Max="191">Prism is rotating CW, speed controll</Capability>
-  <Capability Min="192" Max="255">Prism is rotating CCW, speed controll</Capability>
+  <Capability Min="64" Max="127">CW-CCW rotation, speed control</Capability>
+  <Capability Min="128" Max="191">Prism is rotating CW, speed control</Capability>
+  <Capability Min="192" Max="255">Prism is rotating CCW, speed control</Capability>
  </Channel>
  <Channel Name="Macro program">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="52">Split-color manual setup</Capability>
-  <Capability Min="53" Max="80" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow effect, speed controll</Capability>
+  <Capability Min="53" Max="80" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow effect, speed control</Capability>
   <Capability Min="81" Max="255">Macro programs</Capability>
  </Channel>
  <Channel Name="Function">

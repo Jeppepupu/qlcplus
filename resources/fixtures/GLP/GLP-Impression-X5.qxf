@@ -401,9 +401,9 @@
   <Capability Min="151" Max="153" Preset="ColorMacro" Res1="#82aae6">Filter 197, Alice Blue</Capability>
   <Capability Min="154" Max="156" Preset="ColorMacro" Res1="#c3e1fa">Filter 201, Full C.T. Blue</Capability>
   <Capability Min="157" Max="159" Preset="ColorMacro" Res1="#d7f0ff">Filter 202, Half C.T. Blue</Capability>
-  <Capability Min="160" Max="162" Preset="ColorMacro" Res1="#ebfcff">lter 203, Quarter C.T. Blue</Capability>
+  <Capability Min="160" Max="162" Preset="ColorMacro" Res1="#ebfcff">Filter 203, Quarter C.T. Blue</Capability>
   <Capability Min="163" Max="165" Preset="ColorMacro" Res1="#fac387">Filter 204, Full C.T. Orange</Capability>
-  <Capability Min="166" Max="168" Preset="ColorMacro" Res1="#fcead6">Filter 206, Quartet C.T. Orange</Capability>
+  <Capability Min="166" Max="168" Preset="ColorMacro" Res1="#fcead6">Filter 206, Quarter C.T. Orange</Capability>
   <Capability Min="169" Max="171" Preset="ColorMacro" Res1="#9bdcaf">Filter 219, Fluorescent Green</Capability>
   <Capability Min="172" Max="174" Preset="ColorMacro" Res1="#fac3d7">Filter 247, Filter Minus Green</Capability>
   <Capability Min="175" Max="177" Preset="ColorMacro" Res1="#ffe2e4">Filter 248, Half Minus Green</Capability>
@@ -468,11 +468,11 @@
  <Channel Name="Mix priority">
   <Group Byte="0">Maintenance</Group>
   <Capability Min="0" Max="9">Main Module and Sub Module HTP(highest value takes priority)</Capability>
-  <Capability Min="10" Max="19">Main only (Main Module color takespriority)</Capability>
-  <Capability Min="20" Max="29">Sub only (Sub Module color takespriority)</Capability>
+  <Capability Min="10" Max="19">Main only (Main Module color takes priority)</Capability>
+  <Capability Min="20" Max="29">Sub only (Sub Module color takes priority)</Capability>
   <Capability Min="30" Max="39">Main and Sub additive(Sub Module color value added toMain Module color value)</Capability>
-  <Capability Min="40" Max="49">Main minus Sub Module subtractive(Sub Module color value subtractedfrom Main)</Capability>
-  <Capability Min="50" Max="59">Sub Module minus main subtractive(Main Module color valuesubtracted from Sub Module)</Capability>
+  <Capability Min="40" Max="49">Main minus Sub Module subtractive(Sub Module color value subtracted from Main)</Capability>
+  <Capability Min="50" Max="59">Sub Module minus main subtractive(Main Module color value subtracted from Sub Module)</Capability>
   <Capability Min="60" Max="69">TrueColor 1: Main over Sub – snap</Capability>
   <Capability Min="70" Max="79">TrueColor 2: Sub over Main – snap</Capability>
   <Capability Min="80" Max="89">TrueColor 3: Main over Sub –crossfade</Capability>
@@ -627,7 +627,7 @@
  <Channel Name="Pattern step crossfading (from one step to next)">
   <Group Byte="0">Maintenance</Group>
   <Capability Min="0" Max="9">Off (no crossfading, Snap)</Capability>
-  <Capability Min="10" Max="127">Crossfading:Snap → min. Xfade → max. Xfade(fade in and fade out times areidentical)</Capability>
+  <Capability Min="10" Max="127">Crossfading:Snap → min. Xfade → max. Xfade(fade in and fade out times are identical)</Capability>
   <Capability Min="128" Max="137">Off (no crossfading, Snap)</Capability>
   <Capability Min="138" Max="255">Crossfading with tail:Snap → min. Xfade with tail → max.Xfade with tail(fade in time is shorter than fade outtime)</Capability>
  </Channel>

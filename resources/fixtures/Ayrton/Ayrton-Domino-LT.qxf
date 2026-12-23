@@ -106,7 +106,7 @@
   <Capability Min="24" Max="24" Preset="ColorMacro" Res1="#bf6361">SCARLET</Capability>
   <Capability Min="25" Max="25" Preset="ColorMacro" Res1="#c57f2a">SUNSET RED</Capability>
   <Capability Min="26" Max="28" Preset="ColorMacro" Res1="#96270e">BRIGHT RED</Capability>
-  <Capability Min="29" Max="34" Preset="ColorMacro" Res1="#922a11">PALSA RED</Capability>
+  <Capability Min="29" Max="34" Preset="ColorMacro" Res1="#922a11">PLASA RED</Capability>
   <Capability Min="35" Max="35" Preset="ColorMacro" Res1="#ffb6c1">LIGHT PINK</Capability>
   <Capability Min="36" Max="45" Preset="ColorMacro" Res1="#d9b0c1">MEDIUM PINK</Capability>
   <Capability Min="46" Max="47" Preset="ColorMacro" Res1="#8b008b">DARK MAGENTA</Capability>
@@ -116,7 +116,7 @@
   <Capability Min="58" Max="62" Preset="ColorMacro" Res1="#e6e6fa">LAVENDER</Capability>
   <Capability Min="63" Max="67" Preset="ColorMacro" Res1="#abcad8">PALE BLUE</Capability>
   <Capability Min="68" Max="70" Preset="ColorMacro" Res1="#87ceeb">SKY BLUE</Capability>
-  <Capability Min="71" Max="74" Preset="ColorMacro" Res1="#031050">TOKIO BLUE</Capability>
+  <Capability Min="71" Max="74" Preset="ColorMacro" Res1="#031050">TOKYO BLUE</Capability>
   <Capability Min="75" Max="78" Preset="ColorMacro" Res1="#285d8f">EVENING BLUE</Capability>
   <Capability Min="79" Max="84" Preset="ColorMacro" Res1="#134378">JUST BLUE</Capability>
   <Capability Min="85" Max="87" Preset="ColorMacro" Res1="#072150">DEEPER BLUE</Capability>
@@ -129,7 +129,7 @@
   <Capability Min="103" Max="103" Preset="ColorMacro" Res1="#f3f5b5">STRAW</Capability>
   <Capability Min="104" Max="104" Preset="ColorMacro" Res1="#e2ee15">DEEP AMBER</Capability>
   <Capability Min="105" Max="105" Preset="ColorMacro" Res1="#ffa500">ORANGE</Capability>
-  <Capability Min="106" Max="106" Preset="ColorMacro" Res1="#a6320c">PRIMAY RED</Capability>
+  <Capability Min="106" Max="106" Preset="ColorMacro" Res1="#a6320c">PRIMARY RED</Capability>
   <Capability Min="107" Max="107" Preset="ColorMacro" Res1="#daadb8">LIGHT ROSE</Capability>
   <Capability Min="108" Max="108" Preset="ColorMacro" Res1="#e4ca8b">ENGLISH ROSE</Capability>
   <Capability Min="109" Max="109" Preset="ColorMacro" Res1="#ffa07a">LIGHT SALMON</Capability>

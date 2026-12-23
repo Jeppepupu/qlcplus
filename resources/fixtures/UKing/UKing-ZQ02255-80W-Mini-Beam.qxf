@@ -38,7 +38,7 @@
   <Capability Min="0" Max="9">Spot</Capability>
   <Capability Min="10" Max="19">Flower</Capability>
   <Capability Min="20" Max="29">Asterisk</Capability>
-  <Capability Min="30" Max="39">Three deardrop circle</Capability>
+  <Capability Min="30" Max="39">Three teardrop circle</Capability>
   <Capability Min="40" Max="49">Star</Capability>
   <Capability Min="50" Max="59">Four dots</Capability>
   <Capability Min="60" Max="69">Lens flare</Capability>

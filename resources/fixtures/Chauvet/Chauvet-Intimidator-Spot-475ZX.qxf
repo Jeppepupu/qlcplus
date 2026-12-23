@@ -26,9 +26,9 @@
   <Capability Min="56" Max="63" Preset="ColorMacro" Res1="#ffff00">Yellow</Capability>
   <Capability Min="64" Max="64" Preset="ColorMacro" Res1="#ffffff">White</Capability>
   <Capability Min="65" Max="189" Preset="RotationIndexed">Color indexing</Capability>
-  <Capability Min="190" Max="221" Preset="RotationClockwiseFastToSlow">Color cycling rainbox, fast to slow</Capability>
+  <Capability Min="190" Max="221" Preset="RotationClockwiseFastToSlow">Color cycling rainbow, fast to slow</Capability>
   <Capability Min="222" Max="223" Preset="RotationStop">Stop</Capability>
-  <Capability Min="224" Max="255" Preset="RotationCounterClockwiseSlowToFast">Color cycling rainbox, slow to fast</Capability>
+  <Capability Min="224" Max="255" Preset="RotationCounterClockwiseSlowToFast">Color cycling rainbow, slow to fast</Capability>
  </Channel>
  <Channel Name="Gobo wheel">
   <Group Byte="0">Gobo</Group>

@@ -27,8 +27,8 @@
   <Capability Min="80" Max="95" Preset="ColorMacro" Res1="#55ffff">Light Blue</Capability>
   <Capability Min="96" Max="111" Preset="ColorMacro" Res1="#ff5500">Orange</Capability>
   <Capability Min="112" Max="127" Preset="ColorMacro" Res1="#0000ff">Blue</Capability>
-  <Capability Min="128" Max="191" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow effect in positive roration (speed)</Capability>
-  <Capability Min="192" Max="255" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow effect in négative roration (speed)</Capability>
+  <Capability Min="128" Max="191" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow effect in positive rotation (speed)</Capability>
+  <Capability Min="192" Max="255" Preset="GoboMacro" Res1="Others/rainbow.png">Rainbow effect in negative rotation (speed)</Capability>
  </Channel>
  <Channel Name="Shutter">
   <Group Byte="0">Shutter</Group>
@@ -65,7 +65,7 @@
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="63">Fixed</Capability>
   <Capability Min="64" Max="147">Positive rotation direction (speed)</Capability>
-  <Capability Min="148" Max="231">Négative rotation direction (speed)</Capability>
+  <Capability Min="148" Max="231">Negative rotation direction (speed)</Capability>
   <Capability Min="232" Max="255">Bouncing</Capability>
  </Channel>
  <Channel Name="Special functions">

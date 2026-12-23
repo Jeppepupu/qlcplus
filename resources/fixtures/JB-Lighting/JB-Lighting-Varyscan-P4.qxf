@@ -148,7 +148,7 @@
  <Channel Name="Beam shape">
   <Group Byte="0">Beam</Group>
   <Capability Min="0" Max="7">Frost</Capability>
-  <Capability Min="8" Max="15">Lense</Capability>
+  <Capability Min="8" Max="15">Lens</Capability>
   <Capability Min="16" Max="23">Open (will work only without glass gobo)</Capability>
   <Capability Min="24" Max="255">Frost</Capability>
  </Channel>

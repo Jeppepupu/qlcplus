@@ -133,7 +133,7 @@
  <Channel Name="Dimmer Fine " Preset="IntensityMasterDimmerFine"/>
  <Channel Name="Blade 1 angle">
   <Group Byte="0">Shutter</Group>
-  <Capability Min="0" Max="126">Min anngle -&gt; Parallel</Capability>
+  <Capability Min="0" Max="126">Min angle -&gt; Parallel</Capability>
   <Capability Min="127" Max="128">Parallel</Capability>
   <Capability Min="129" Max="255">Parallel -&gt; Max angle</Capability>
  </Channel>
@@ -147,7 +147,7 @@
  </Channel>
  <Channel Name="Blade 2 angle">
   <Group Byte="0">Shutter</Group>
-  <Capability Min="0" Max="126">Min anngle -&gt; Parallel</Capability>
+  <Capability Min="0" Max="126">Min angle -&gt; Parallel</Capability>
   <Capability Min="127" Max="128">Parallel</Capability>
   <Capability Min="129" Max="255">Parallel -&gt; Max angle</Capability>
  </Channel>
@@ -157,7 +157,7 @@
  </Channel>
  <Channel Name="Blade 3 angle">
   <Group Byte="0">Shutter</Group>
-  <Capability Min="0" Max="126">Min anngle -&gt; Parallel</Capability>
+  <Capability Min="0" Max="126">Min angle -&gt; Parallel</Capability>
   <Capability Min="127" Max="128">Parallel</Capability>
   <Capability Min="129" Max="255">Parallel -&gt; Max angle</Capability>
  </Channel>
@@ -167,7 +167,7 @@
  </Channel>
  <Channel Name="Blade 4 angle">
   <Group Byte="0">Shutter</Group>
-  <Capability Min="0" Max="126">Min anngle -&gt; Parallel</Capability>
+  <Capability Min="0" Max="126">Min angle -&gt; Parallel</Capability>
   <Capability Min="127" Max="128">Parallel</Capability>
   <Capability Min="129" Max="255">Parallel -&gt; Max angle</Capability>
  </Channel>

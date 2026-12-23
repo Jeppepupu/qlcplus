@@ -43,7 +43,7 @@
   <Capability Min="11" Max="87">Max size to min size</Capability>
   <Capability Min="88" Max="150">Auto zooming max-min slow to fast</Capability>
   <Capability Min="151" Max="200">Auto zooming min-max slow to fast</Capability>
-  <Capability Min="201" Max="255">Continuosly min-max-min slow to fast</Capability>
+  <Capability Min="201" Max="255">Continuously min-max-min slow to fast</Capability>
  </Channel>
  <Channel Name="Pattern Buildup (drawing)">
   <Group Byte="0">Effect</Group>

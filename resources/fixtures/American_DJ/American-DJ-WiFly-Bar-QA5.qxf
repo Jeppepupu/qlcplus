@@ -48,7 +48,7 @@
    <Alias Mode="8 Channel" Channel="Strobing" With="Program Speed"/>
   </Capability>
   <Capability Min="205" Max="255" Preset="Alias">Sound Active Mode
-   <Alias Mode="8 Channel" Channel="Strobing" With="Sound Sensivity"/>
+   <Alias Mode="8 Channel" Channel="Strobing" With="Sound Sensitivity"/>
   </Capability>
  </Channel>
  <Channel Name="Color Change">
@@ -112,10 +112,10 @@
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="255">Program Speed slow - fast</Capability>
  </Channel>
- <Channel Name="Sound Sensivity">
+ <Channel Name="Sound Sensitivity">
   <Group Byte="0">Speed</Group>
   <Capability Min="0" Max="31">no function</Capability>
-  <Capability Min="32" Max="255">Sound Sensivity low - high</Capability>
+  <Capability Min="32" Max="255">Sound Sensitivity low - high</Capability>
  </Channel>
  <Channel Name="Programs">
   <Group Byte="0">Effect</Group>
@@ -175,7 +175,7 @@
   <Capability Min="226" Max="235" Preset="Alias">Program 22</Capability>
   <Capability Min="236" Max="245" Preset="Alias">Auto Run</Capability>
   <Capability Min="246" Max="255" Preset="Alias">Sound Active
-   <Alias Mode="9 Channel" Channel="Program Speed" With="Sound Sensivity"/>
+   <Alias Mode="9 Channel" Channel="Program Speed" With="Sound Sensitivity"/>
   </Capability>
  </Channel>
  <Channel Name="Red 1" Preset="IntensityRed"/>

@@ -57,7 +57,7 @@
   <Capability Min="211" Max="220" Preset="ColorDoubleMacro" Res1="#ffffff" Res2="#0000ff">White, Blue</Capability>
   <Capability Min="221" Max="230">Red, green, blue, white, amber, UV</Capability>
   <Capability Min="231" Max="240">Colour sequence, increasing speed</Capability>
-  <Capability Min="241" Max="255">Colour transion (fade), increasing speed</Capability>
+  <Capability Min="241" Max="255">Colour transition (fade), increasing speed</Capability>
  </Channel>
  <Channel Name="Auto programs">
   <Group Byte="0">Effect</Group>

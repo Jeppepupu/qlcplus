@@ -35,7 +35,7 @@
   <Capability Min="210" Max="219" Preset="ColorDoubleMacro" Res1="#ffaa00" Res2="#aa00ff">Amber + UV</Capability>
   <Capability Min="220" Max="229">Red + Green + Blue</Capability>
   <Capability Min="230" Max="239">Red + Blue + Amber</Capability>
-  <Capability Min="240" Max="255">Red + Green + Blue + White + Ambre + UV</Capability>
+  <Capability Min="240" Max="255">Red + Green + Blue + White + Amber + UV</Capability>
  </Channel>
  <Channel Name="Strobe">
   <Group Byte="0">Shutter</Group>

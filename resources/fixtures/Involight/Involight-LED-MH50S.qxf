@@ -81,7 +81,7 @@
   <Capability Min="0" Max="7">Reserved</Capability>
   <Capability Min="8" Max="27">Blackout while pan/tilt moving</Capability>
   <Capability Min="28" Max="47">Blackout while gobo wheel moving</Capability>
-  <Capability Min="48" Max="67">Disabled blackout whilepan/tilt/gobo wheel moving</Capability>
+  <Capability Min="48" Max="67">Disabled blackout while pan/tilt/gobo wheel moving</Capability>
   <Capability Min="68" Max="87">Blackout while color wheel moving</Capability>
   <Capability Min="88" Max="107">Disabled blackout while pan/tilt/color wheel moving</Capability>
   <Capability Min="108" Max="127">Disabled blackout while gobo wheel/color wheel moving</Capability>

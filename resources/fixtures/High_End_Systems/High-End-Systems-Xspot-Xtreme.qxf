@@ -123,7 +123,7 @@
   <Group Byte="0">Colour</Group>
   <Capability Min="0" Max="255">See manual</Capability>
  </Channel>
- <Channel Name="Mix Color Fuction">
+ <Channel Name="Mix Color Function">
   <Group Byte="0">Colour</Group>
   <Capability Min="0" Max="15">Pure Mix</Capability>
   <Capability Min="16" Max="31">Continuous</Capability>
@@ -330,7 +330,7 @@
   <Channel Number="13">Control</Channel>
   <Channel Number="14">Static Color Function</Channel>
   <Channel Number="15">Static Color Position </Channel>
-  <Channel Number="16">Mix Color Fuction</Channel>
+  <Channel Number="16">Mix Color Function</Channel>
   <Channel Number="17">Red</Channel>
   <Channel Number="18">Green</Channel>
   <Channel Number="19">Blue</Channel>

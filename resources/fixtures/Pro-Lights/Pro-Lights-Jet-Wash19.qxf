@@ -72,8 +72,8 @@
   <Capability Min="36" Max="37">apricot</Capability>
   <Capability Min="38" Max="39">bright blue</Capability>
   <Capability Min="40" Max="41">primary green</Capability>
-  <Capability Min="42" Max="43">special lavander</Capability>
-  <Capability Min="44" Max="45">pale lavander</Capability>
+  <Capability Min="42" Max="43">special lavender</Capability>
+  <Capability Min="44" Max="45">pale lavender</Capability>
   <Capability Min="46" Max="47">deep golden amber</Capability>
   <Capability Min="48" Max="49">medium blue</Capability>
   <Capability Min="50" Max="51">bright pink</Capability>

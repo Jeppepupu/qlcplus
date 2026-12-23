@@ -63,7 +63,7 @@
   <Capability Min="224" Max="249" Preset="Alias">Sound activated 1
    <Alias Mode="11 Channel" Channel="No function" With="Sound Sensitivity"/>
   </Capability>
-  <Capability Min="250" Max="255" Preset="Alias">Soiund Activated 2
+  <Capability Min="250" Max="255" Preset="Alias">Sound Activated 2
    <Alias Mode="11 Channel" Channel="No function" With="Sound Sensitivity"/>
   </Capability>
  </Channel>

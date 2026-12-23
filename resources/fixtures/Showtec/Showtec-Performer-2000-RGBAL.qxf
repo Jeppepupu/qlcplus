@@ -44,9 +44,9 @@
   <Capability Min="0" Max="9">Preset dimmer speed from the device's menu</Capability>
   <Capability Min="10" Max="30">Linear dimmer</Capability>
   <Capability Min="31" Max="69">Non-linear dimmer 1 (fastest)</Capability>
-  <Capability Min="70" Max="129">Non-linear dimme 2</Capability>
-  <Capability Min="130" Max="189">Non-linear dimme 3</Capability>
-  <Capability Min="190" Max="255">Non-linear dimme 4 (slowest)</Capability>
+  <Capability Min="70" Max="129">Non-linear dimmer 2</Capability>
+  <Capability Min="130" Max="189">Non-linear dimmer 3</Capability>
+  <Capability Min="190" Max="255">Non-linear dimmer 4 (slowest)</Capability>
  </Channel>
  <Channel Name="Master dimmer" Preset="IntensityMasterDimmer"/>
  <Channel Name="Master dimmer fine" Preset="IntensityMasterDimmerFine"/>
@@ -122,7 +122,7 @@
  </Channel>
  <Channel Name="Program Speed">
   <Group Byte="0">Speed</Group>
-  <Capability Min="0" Max="255" Preset="SlowToFast">Program speed adjustement, from slow to fast</Capability>
+  <Capability Min="0" Max="255" Preset="SlowToFast">Program speed adjustment, from slow to fast</Capability>
  </Channel>
  <Mode Name="8 Channel">
   <Channel Number="0">Dimmer</Channel>

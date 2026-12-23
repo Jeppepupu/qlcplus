@@ -53,7 +53,7 @@
  <Channel Name="GO">
   <Group Byte="0">Effect</Group>
   <Capability Min="0" Max="199">OFF</Capability>
-  <Capability Min="200" Max="249">Continous</Capability>
+  <Capability Min="200" Max="249">Continuous</Capability>
   <Capability Min="250" Max="255">Step in preset</Capability>
  </Channel>
  <Mode Name="RAW">

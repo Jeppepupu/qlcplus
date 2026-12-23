@@ -65,7 +65,7 @@
   <Capability Min="145" Max="154">BOOST OFF</Capability>
   <Capability Min="155" Max="164">DISPLAY STAND-BY OFF - DEFAULT</Capability>
   <Capability Min="165" Max="174">DISPLAY STAND-BY ON</Capability>
-  <Capability Min="175" Max="176">NO DMX ACTION - KEEP LAST DEMX - DEFAULT</Capability>
+  <Capability Min="175" Max="176">NO DMX ACTION - KEEP LAST DMX - DEFAULT</Capability>
   <Capability Min="177" Max="178">NO DMX ACTION - Black-out</Capability>
   <Capability Min="179" Max="180">NO DMX ACTION - LED ON @ 100%</Capability>
   <Capability Min="181" Max="182">NO DMX ACTION - LED ON @ 60%</Capability>

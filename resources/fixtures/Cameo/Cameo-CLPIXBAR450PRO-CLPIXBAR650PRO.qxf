@@ -80,7 +80,7 @@
  <Channel Name="Sound">
   <Group Byte="0">Nothing</Group>
   <Capability Min="0" Max="5">Sound Control OFF ( Mic sensitivity)</Capability>
-  <Capability Min="6" Max="255">Sound Control ON Low -&gt; High (MIc sensititvity)</Capability>
+  <Capability Min="6" Max="255">Sound Control ON Low -&gt; High (MIc sensitivity)</Capability>
  </Channel>
  <Channel Name="Red 1" Preset="IntensityRed"/>
  <Channel Name="Green 1" Preset="IntensityGreen"/>

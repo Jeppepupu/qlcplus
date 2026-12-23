@@ -68,7 +68,7 @@
   <Capability Min="141" Max="145" Preset="ColorMacro" Res1="#f4ae2d">Chrome orange (179)</Capability>
   <Capability Min="146" Max="150" Preset="ColorMacro" Res1="#ff9f01">Orange (105)</Capability>
   <Capability Min="151" Max="155" Preset="ColorMacro" Res1="#ff8d34">Gold amber (021)</Capability>
-  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millenium gold (778)</Capability>
+  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millennium gold (778)</Capability>
   <Capability Min="161" Max="165" Preset="ColorMacro" Res1="#ff6002">Deep golden amber (135)</Capability>
   <Capability Min="166" Max="170" Preset="ColorMacro" Res1="#de3e30">Flame red (164)</Capability>
   <Capability Min="171" Max="185" Preset="ColorMacro" Res1="#ffffff">White 1: 2700K</Capability>
@@ -222,7 +222,7 @@
   <Capability Min="141" Max="145" Preset="ColorMacro" Res1="#f4ae2d">Chrome orange (179)</Capability>
   <Capability Min="146" Max="150" Preset="ColorMacro" Res1="#ff9f01">Orange (105)</Capability>
   <Capability Min="151" Max="155" Preset="ColorMacro" Res1="#ff8d34">Gold amber (021)</Capability>
-  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millenium gold (778)</Capability>
+  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millennium gold (778)</Capability>
   <Capability Min="161" Max="165" Preset="ColorMacro" Res1="#ff6002">Deep golden amber (135)</Capability>
   <Capability Min="166" Max="170" Preset="ColorMacro" Res1="#de3e30">Flame red (164)</Capability>
   <Capability Min="171" Max="185" Preset="ColorMacro" Res1="#ffffff">White 1: 2700K</Capability>
@@ -265,7 +265,7 @@
   <Capability Min="141" Max="145" Preset="ColorMacro" Res1="#f4ae2d">Chrome orange (179)</Capability>
   <Capability Min="146" Max="150" Preset="ColorMacro" Res1="#ff9f01">Orange (105)</Capability>
   <Capability Min="151" Max="155" Preset="ColorMacro" Res1="#ff8d34">Gold amber (021)</Capability>
-  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millenium gold (778)</Capability>
+  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millennium gold (778)</Capability>
   <Capability Min="161" Max="165" Preset="ColorMacro" Res1="#ff6002">Deep golden amber (135)</Capability>
   <Capability Min="166" Max="170" Preset="ColorMacro" Res1="#de3e30">Flame red (164)</Capability>
   <Capability Min="171" Max="185" Preset="ColorMacro" Res1="#ffffff">White 1: 2700K</Capability>
@@ -308,7 +308,7 @@
   <Capability Min="141" Max="145" Preset="ColorMacro" Res1="#f4ae2d">Chrome orange (179)</Capability>
   <Capability Min="146" Max="150" Preset="ColorMacro" Res1="#ff9f01">Orange (105)</Capability>
   <Capability Min="151" Max="155" Preset="ColorMacro" Res1="#ff8d34">Gold amber (021)</Capability>
-  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millenium gold (778)</Capability>
+  <Capability Min="156" Max="160" Preset="ColorMacro" Res1="#f87e26">Millennium gold (778)</Capability>
   <Capability Min="161" Max="165" Preset="ColorMacro" Res1="#ff6002">Deep golden amber (135)</Capability>
   <Capability Min="166" Max="170" Preset="ColorMacro" Res1="#de3e30">Flame red (164)</Capability>
   <Capability Min="171" Max="185" Preset="ColorMacro" Res1="#ffffff">White 1: 2700K</Capability>

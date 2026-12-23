@@ -25,7 +25,7 @@
  </Channel>
  <Channel Name="Colours macro">
   <Group Byte="0">Colour</Group>
-  <Capability Min="0" Max="9">No Fuction</Capability>
+  <Capability Min="0" Max="9">No Function</Capability>
   <Capability Min="10" Max="19" Preset="ColorMacro" Res1="#ff0000">Red</Capability>
   <Capability Min="20" Max="29" Preset="ColorMacro" Res1="#00ff00">Green</Capability>
   <Capability Min="30" Max="39" Preset="ColorMacro" Res1="#0000ff">Blue</Capability>

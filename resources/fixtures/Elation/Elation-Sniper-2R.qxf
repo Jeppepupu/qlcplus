@@ -28,9 +28,9 @@
   <Capability Min="23" Max="24" Preset="ColorMacro" Res1="#e97a24">Orange</Capability>
   <Capability Min="25" Max="26" Preset="ColorDoubleMacro" Res1="#e97a24" Res2="#de137a">Split Orange / Magenta</Capability>
   <Capability Min="27" Max="29" Preset="ColorMacro" Res1="#de137a">Magenta</Capability>
-  <Capability Min="30" Max="31" Preset="ColorDoubleMacro" Res1="#de137a" Res2="#8e85b8">Split Magenta / Lavendar</Capability>
-  <Capability Min="32" Max="33" Preset="ColorMacro" Res1="#8e85b8">Lavendar</Capability>
-  <Capability Min="34" Max="35" Preset="ColorDoubleMacro" Res1="#8e85b8" Res2="#ee9ca1">Split Lavendar / Light Pink</Capability>
+  <Capability Min="30" Max="31" Preset="ColorDoubleMacro" Res1="#de137a" Res2="#8e85b8">Split Magenta / Lavender</Capability>
+  <Capability Min="32" Max="33" Preset="ColorMacro" Res1="#8e85b8">Lavender</Capability>
+  <Capability Min="34" Max="35" Preset="ColorDoubleMacro" Res1="#8e85b8" Res2="#ee9ca1">Split Lavender / Light Pink</Capability>
   <Capability Min="36" Max="38" Preset="ColorMacro" Res1="#ee9ca1">Light Pink</Capability>
   <Capability Min="39" Max="40" Preset="ColorDoubleMacro" Res1="#ee9ca1" Res2="#bad97d">Split Light Pink / Yellow Green</Capability>
   <Capability Min="41" Max="42" Preset="ColorMacro" Res1="#bad97d">Yellow Green</Capability>
@@ -167,11 +167,11 @@
  </Channel>
  <Channel Name="Pan Shaking Movement Range">
   <Group Byte="0">Beam</Group>
-  <Capability Min="0" Max="255">Pan Shaking Movement Range Adjustement</Capability>
+  <Capability Min="0" Max="255">Pan Shaking Movement Range Adjustment</Capability>
  </Channel>
  <Channel Name="Tilt Shaking Movement Range">
   <Group Byte="0">Beam</Group>
-  <Capability Min="0" Max="255">Tilt Shaking Movement Range Adjustement</Capability>
+  <Capability Min="0" Max="255">Tilt Shaking Movement Range Adjustment</Capability>
  </Channel>
  <Channel Name="Pan 1">
   <Group Byte="0">Pan</Group>
