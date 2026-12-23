@@ -30,6 +30,8 @@
 #include "qlcfixturedefcache.h"
 #include "virtualconsole.h"
 #include "vcframe_test.h"
+#include "vcframepageshortcut.h"
+#include "qlcinputsource.h"
 #include "mastertimer.h"
 #include "vcbutton.h"
 #include "vcwidget.h"
@@ -433,6 +435,32 @@ void VCFrame_Test::mouseMoveEvent()
     QVERIFY(child.isBottomFrame() == false);
     child.mouseMoveEvent(&ev);
     QCOMPARE(child.pos(), QPoint(0, 0));
+}
+
+void VCFrame_Test::pageShortcutInput()
+{
+    QWidget w;
+    VCFrame frame(&w, m_doc, true);
+    frame.setMultipageMode(true);
+    frame.setTotalPagesNumber(3);
+
+    QList<VCFramePageShortcut *> shortcuts;
+    for (int i = 0; i < 3; i++)
+    {
+        VCFramePageShortcut *shortcut = new VCFramePageShortcut(i, VCFrame::shortcutsBaseInputSourceId + i);
+        shortcut->m_inputSource = QSharedPointer<QLCInputSource>(new QLCInputSource(0, i));
+        shortcuts << shortcut;
+    }
+    frame.setShortcuts(shortcuts);
+    qDeleteAll(shortcuts);
+
+    // hold the key of page 1, press the key of page 2, then release the first one
+    frame.slotInputValueChanged(0, 1, 100);
+    QCOMPARE(frame.currentPage(), 1);
+    frame.slotInputValueChanged(0, 2, 255);
+    QCOMPARE(frame.currentPage(), 2);
+    frame.slotInputValueChanged(0, 1, 0);
+    QCOMPARE(frame.currentPage(), 2);
 }
 
 QTEST_MAIN(VCFrame_Test)

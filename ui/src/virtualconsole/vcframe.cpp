@@ -810,7 +810,7 @@ void VCFrame::slotInputValueChanged(quint32 universe, quint32 channel, uchar val
         slotPreviousPage();
     else if (checkInputSource(universe, pagedCh, value, sender(), nextPageInputSourceId) && value)
         slotNextPage();
-    else
+    else if (value)
     {
         foreach (VCFramePageShortcut* shortcut, m_pageShortcuts)
         {

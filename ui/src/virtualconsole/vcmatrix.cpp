@@ -1460,7 +1460,7 @@ void VCMatrix::slotInputValueChanged(quint32 universe, quint32 channel, uchar va
                 KnobWidget* knob = reinterpret_cast<KnobWidget*>(it.key());
                 knob->setValue(value);
             }
-            else
+            else if (value > 0) // act on press only, not on release
             {
                 QPushButton *button = reinterpret_cast<QPushButton*>(it.key());
                 button->click();
